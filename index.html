@@ -1,0 +1,1003 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-font="m">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2f6b4f">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjM2Q4ZjZjIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMWY0NTMzIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9InVybCgjZykiLz48ZyBmaWxsPSIjZmZmZmZmIj48cmVjdCB4PSIyMSIgeT0iMTMiIHdpZHRoPSIyMiIgaGVpZ2h0PSI3IiByeD0iMiIvPjxyZWN0IHg9IjE3IiB5PSIyNCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjciIHJ4PSIyIi8+PHJlY3QgeD0iMTMiIHk9IjM1IiB3aWR0aD0iMzgiIGhlaWdodD0iNyIgcng9IjIiLz48cmVjdCB4PSI5IiB5PSI0NiIgd2lkdGg9IjQ2IiBoZWlnaHQ9IjciIHJ4PSIyIiBvcGFjaXR5PSIwLjc1Ii8+PC9nPjwvc3ZnPg==">
+<title>Демография · ЕГЭ по географии · тренажёр</title>
+<style>
+  :root{
+    --ink:#24302a; --muted:#6b7266; --line:#e0d9c7; --accent:#2f6b4f; --accent-ink:#fff;
+    --accent-soft:#e6efe3; --bg:#f4f0e6; --surface:#fffdf4; --surface2:#f5f6e9;
+    --surface3:#f7f8ef; --green:#2e7d32; --red:#b23b3b; --gold:#b07d2a;
+    --shadow:rgba(47,107,79,.12);
+  }
+  html[data-theme="dark"]{
+    --ink:#e6ebe2; --muted:#a7b0a4; --line:#3b473c; --accent:#8fc0a3; --accent-ink:#101a13;
+    --accent-soft:#2b3a2f; --bg:#1a201b; --surface:#222a23; --surface2:#1f2620;
+    --surface3:#283028; --green:#7fbf86; --red:#e08a8a; --gold:#d6b36a;
+    --shadow:rgba(0,0,0,.3);
+  }
+  html{font-size:17px}
+  html[data-font="s"]{font-size:15.5px}
+  html[data-font="l"]{font-size:19px}
+  *{box-sizing:border-box}
+  body{margin:0;color:var(--ink);font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;
+       font-size:1rem;line-height:1.6;background-color:var(--bg);
+       background-image:radial-gradient(rgba(47,107,79,.055) 1px, transparent 1.4px),
+         radial-gradient(1100px 520px at 10% -8%, rgba(120,160,120,.12) 0%, rgba(120,160,120,0) 62%),
+         radial-gradient(900px 480px at 94% 2%, rgba(214,190,140,.16) 0%, rgba(214,190,140,0) 58%);
+       background-size:22px 22px, auto, auto;background-attachment:fixed}
+  a{color:var(--accent)}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 18px 56px}
+  header{background:linear-gradient(180deg,var(--surface),var(--surface2));border-bottom:1px solid var(--line);
+         position:sticky;top:0;z-index:6}
+  .top{max-width:1000px;margin:0 auto;padding:10px 18px;display:flex;gap:14px;align-items:center;
+       justify-content:space-between;flex-wrap:wrap}
+  .brand{font-weight:700;color:var(--accent);text-decoration:none;font-size:1rem;
+         display:inline-flex;align-items:center;gap:9px}
+  nav{display:flex;gap:4px;flex-wrap:wrap}
+  nav a{padding:6px 10px;border-radius:8px;text-decoration:none;color:var(--muted);font-size:.85rem;font-weight:600}
+  nav a:hover{background:var(--accent-soft)}
+  nav a.on{background:var(--accent-soft);color:var(--accent)}
+  .tools{display:flex;gap:6px;align-items:center}
+  .tbtn{background:var(--surface3);border:1px solid var(--line);border-radius:8px;cursor:pointer;
+        padding:6px 9px;font:inherit;font-size:.8rem;color:var(--ink)}
+  .tbtn:hover{border-color:var(--accent)}
+  .card{background:linear-gradient(180deg,var(--surface) 0%,var(--surface2) 100%);
+        border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:16px;
+        padding:1.4rem;box-shadow:0 12px 28px var(--shadow);margin-top:1rem}
+  h1{font-size:1.65rem;line-height:1.25;margin:.3rem 0 .6rem}
+  h2{font-size:1.25rem;margin:1.4rem 0 .6rem}
+  p{margin:0 0 .75rem}
+  .sub{color:var(--muted);font-size:.95rem}
+  .btn{display:inline-block;border:0;border-radius:10px;padding:.7rem 1.25rem;font:inherit;font-weight:600;
+       cursor:pointer;background:var(--accent);color:var(--accent-ink,#fff);text-decoration:none}
+  .btn:hover{filter:brightness(1.07)}
+  .btn.ghost{background:var(--accent-soft);color:var(--ink)}
+  .btn.small{padding:.45rem .8rem;font-size:.85rem}
+  .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:1rem;align-items:center}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:1rem}
+  .sec{background:linear-gradient(180deg,var(--surface) 0%,var(--surface2) 100%);border:1px solid var(--line);
+       border-radius:14px;padding:1rem;text-decoration:none;color:var(--ink);display:block}
+  .sec:hover{border-color:var(--accent);box-shadow:0 10px 22px var(--shadow)}
+  .sec b{display:block;font-size:1rem;margin-bottom:.2rem}
+  .sec span{color:var(--muted);font-size:.85rem}
+  .sec i{display:block;margin-top:.5rem;font-size:.8rem;color:var(--accent);font-style:normal;font-weight:700}
+  .formula{background:var(--surface3);border:1px solid var(--line);border-left:5px solid var(--accent);
+           border-radius:10px;padding:.8rem 1rem;margin:.9rem 0;font-size:1.15rem;font-weight:600}
+  .fnote{display:block;font-size:.8rem;font-weight:400;color:var(--muted);margin-top:.3rem}
+  .scheme{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap;margin:1rem 0 .4rem}
+  .box{background:var(--surface3);border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;
+       flex:1;min-width:110px;text-align:center}
+  .box span{display:block;font-size:.75rem;color:var(--muted)}
+  .box b{font-size:1.1rem}
+  .box.res{background:var(--accent-soft);border-color:var(--accent)}
+  .arrow{align-self:center;font-size:1.1rem;color:var(--accent);font-weight:700}
+  .cap{font-size:.8rem;color:var(--muted);text-align:center;margin:.2rem 0 1rem}
+  .chart{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.8rem;margin-top:.6rem}
+  .chart svg{width:100%;height:auto;display:block}
+  .example{background:var(--accent-soft);border:1px solid var(--line);border-radius:10px;padding:.8rem 1rem;margin:.9rem 0}
+  .warn{background:rgba(176,125,42,.12);border:1px solid rgba(176,125,42,.35);border-radius:10px;padding:.8rem 1rem}
+  .bar{height:6px;background:var(--line);border-radius:4px;overflow:hidden;margin:.4rem 0 1rem}
+  .bar > i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+  .type{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:.4rem}
+  .q{font-size:1.1rem;margin-bottom:.9rem}
+  .opt{display:block;width:100%;text-align:left;font:inherit;cursor:pointer;background:var(--surface3);
+       border:1px solid var(--line);border-radius:10px;padding:.7rem 1rem;margin-bottom:.5rem;color:var(--ink)}
+  .opt:hover:not(:disabled){border-color:var(--accent)}
+  .opt:disabled{cursor:default}
+  .opt.correct{background:rgba(46,125,50,.16);border-color:var(--green);font-weight:600}
+  .opt.wrong{background:rgba(178,59,59,.14);border-color:var(--red)}
+  .opt.sel{border-color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}
+  .fb{margin-top:.9rem;padding:.8rem 1rem;border-radius:10px;display:none}
+  .fb.show{display:block}
+  .fb.ok{background:rgba(46,125,50,.14)}
+  .fb.no{background:rgba(178,59,59,.12)}
+  .fb b{display:block;margin-bottom:.3rem}
+  details{margin-top:.6rem;font-size:.92rem}
+  summary{cursor:pointer;color:var(--accent);font-weight:600}
+  details ol{margin:.5rem 0 0 1.2rem;padding:0}
+  .note{font-size:.85rem;color:var(--muted);margin-top:.6rem}
+  .stats{display:flex;gap:14px;flex-wrap:wrap;margin:.8rem 0 1rem}
+  .stat{background:var(--surface3);border:1px solid var(--line);border-radius:12px;padding:.7rem 1rem;min-width:100px}
+  .stat span{display:block;font-size:.78rem;color:var(--muted)}
+  .stat strong{font-size:1.3rem}
+  .miss{border-top:1px solid var(--line);padding:.6rem 0;font-size:.95rem}
+  .miss .t{color:var(--muted);font-size:.8rem}
+  .crumbs{font-size:.85rem;color:var(--muted);margin-top:1rem}
+  footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:1.6rem}
+  table{border-collapse:collapse;width:100%;margin:.8rem 0;font-size:.92rem}
+  th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left}
+  th{background:var(--surface3)}
+  .timer{font-variant-numeric:tabular-nums;font-weight:700;color:var(--accent)}
+  .timer.low{color:var(--red)}
+  .field{display:flex;flex-direction:column;gap:.25rem;font-size:.85rem;color:var(--muted)}
+  .field input{font:inherit;padding:.5rem .6rem;border:1px solid var(--line);border-radius:8px;
+               background:var(--surface3);color:var(--ink);width:100%}
+  .field select{font:inherit;padding:.5rem .6rem;border:1px solid var(--line);border-radius:8px;
+                background:var(--surface3);color:var(--ink);width:100%}
+  .calcgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:.6rem 0}
+  .calcres{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-top:.8rem}
+  .calcres div{background:var(--surface3);border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem}
+  .calcres span{display:block;font-size:.75rem;color:var(--muted)}
+  .calcres b{font-size:1.15rem}
+  .mapgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:.8rem}
+  .mapcard{border-radius:10px;padding:.6rem .7rem;border:1px solid var(--line);font-size:.85rem}
+  .mapcard b{display:block;font-size:1.05rem}
+  .answer{display:flex;gap:8px;flex-wrap:wrap;margin-top:.6rem}
+  .answer input{font:inherit;padding:.6rem .7rem;border:1px solid var(--line);border-radius:8px;
+                background:var(--surface3);color:var(--ink);width:180px}
+  .skip{position:fixed;left:-9999px;top:0;z-index:30;background:var(--surface);color:var(--ink);
+        border:1px solid var(--accent);border-radius:0 0 10px 0;padding:.6rem 1rem;text-decoration:none}
+  .skip:focus{left:0}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .hint{font-size:.85rem;color:var(--muted);margin-top:.45rem}
+  .src{border-top:1px solid var(--line);padding:.8rem 0}
+  .src b{display:block}
+  .src p{margin:.15rem 0;font-size:.9rem;color:var(--muted)}
+  .keys{margin-top:1.6rem;border-top:2px dashed var(--line);padding-top:1rem}
+  body:not(.keys-mode) .keys{display:none}
+  .keys h2{margin-top:0}
+  .print-only{display:none}
+  [hidden]{display:none !important}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:.5rem 0}
+  .chips label{display:inline-flex;align-items:center;gap:6px;background:var(--surface3);
+               border:1px solid var(--line);border-radius:999px;padding:.35rem .7rem;font-size:.88rem;cursor:pointer}
+  .chips input{accent-color:var(--accent)}
+  .paper{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1rem;margin-top:1rem}
+  .paper h3{margin:.6rem 0 .3rem;font-size:1rem}
+  .paper .ptask{padding:.5rem 0;border-bottom:1px dotted var(--line);break-inside:avoid}
+  .paper .ptask .popt{margin-left:1.1rem;color:var(--muted)}
+  .top{position:relative}
+  .panel{position:absolute;right:0;top:calc(100% + 8px);width:min(330px,calc(100vw - 36px));
+         background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;
+         box-shadow:0 18px 40px var(--shadow);z-index:12;color:var(--ink)}
+  .panel h3{margin:.1rem 0 .6rem;font-size:.95rem}
+  .swatches{display:grid;grid-template-columns:repeat(7,1fr);gap:7px}
+  .swatch{aspect-ratio:1;width:100%;border-radius:9px;border:1px solid var(--line);cursor:pointer;padding:0}
+  .swatch[aria-pressed="true"]{outline:3px solid var(--accent);outline-offset:2px}
+  .colorrow{display:flex;gap:12px;margin-top:12px;flex-wrap:wrap}
+  .colorrow label{display:flex;flex-direction:column;gap:4px;font-size:.8rem;color:var(--muted)}
+  .colorrow input[type="color"]{width:104px;height:36px;border:1px solid var(--line);border-radius:8px;
+                                background:var(--surface3);padding:2px;cursor:pointer}
+  .phead{display:flex;align-items:center;justify-content:space-between;margin-bottom:.3rem}
+  .phead h3{margin:0}
+  .sgroup{border-top:1px solid var(--line);padding:.65rem 0}
+  .slabel{font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);
+          font-weight:700;margin-bottom:.45rem}
+  .seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .seg button{background:var(--surface3);border:0;padding:.45rem .85rem;font:inherit;font-size:.86rem;
+              color:var(--ink);cursor:pointer}
+  .seg button + button{border-left:1px solid var(--line)}
+  .seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink,#fff)}
+  .plinks{display:flex;flex-direction:column;gap:.3rem}
+  .plinks a{font-size:.9rem;padding:.15rem 0}
+  .gear{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:7px}
+  .gear svg{width:17px;height:17px;display:block}
+  @media (max-width:640px){
+    .panel{max-height:76vh;overflow:auto}
+  }
+  html.custom-look body{background-image:none}
+  @media (max-width:640px){
+    .card{padding:1rem}
+    h1{font-size:1.3rem}
+    .q{font-size:1rem}
+    .top{padding:8px 12px;gap:8px}
+    nav{flex-wrap:nowrap;overflow-x:auto;max-width:100%;padding-bottom:2px}
+    nav a{white-space:nowrap;padding:6px 8px}
+    .tools{width:100%}
+    .wrap{padding:0 12px 40px}
+    .stat{flex:1 1 42%;min-width:0}
+    .answer input{width:100%}
+    .mapgrid,.calcgrid,.calcres{grid-template-columns:1fr 1fr}
+    table{display:block;overflow-x:auto;white-space:nowrap}
+  }
+  @media print{
+    @page{margin:14mm}
+    header,.tools,.panel,nav,.btn,.tbtn,.answer,.row,footer,.bar,details,.no-print,.crumbs,.skip{display:none !important}
+    body{background:#fff;color:#000}
+    .wrap{max-width:none;padding:0}
+    .card{box-shadow:none;border:0;border-top:0;padding:0;margin:0;background:#fff}
+    h1,h2{break-after:avoid}
+    .q,.opt,.miss,.src,.paper .ptask{break-inside:avoid}
+    a{color:#000;text-decoration:none}
+    .print-only{display:block}
+    body:not(.keys-mode) .keys{display:none}
+    body.keys-mode .keys{display:block}
+    .opt:disabled{opacity:1}
+    .paper{border:0;padding:0}
+    html.custom-look body{background:#fff !important}
+    html.custom-look .card,html.custom-look .sec,html.custom-look header{
+      --ink:#000;--muted:#333;--line:#999;--surface:#fff;--surface2:#fff;--surface3:#fff}
+  }
+</style>
+<style id="lookVars"></style>
+</head>
+<body>
+<a class="skip" href="#app">Перейти к содержанию</a>
+<header><div class="top">
+  <a class="brand" href="#/"><svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true">
+    <rect width="64" height="64" rx="14" fill="#2f6b4f"/><g fill="#fff">
+    <rect x="21" y="13" width="22" height="7" rx="2"/><rect x="17" y="24" width="30" height="7" rx="2"/>
+    <rect x="13" y="35" width="38" height="7" rx="2"/><rect x="9" y="46" width="46" height="7" rx="2" opacity=".75"/></g></svg>
+    Демография · ЕГЭ</a>
+  <nav id="nav"></nav>
+  <div class="tools">
+    <button class="tbtn gear" id="settingsBtn" aria-expanded="false" aria-controls="settingsPanel" aria-label="Настройки сайта" title="Настройки">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="3.2"/>
+        <path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1 1.56V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.11-1.56 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.56-1H3a2 2 0 1 1 0-4h.1A1.7 1.7 0 0 0 4.6 9a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1-1.56V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.56 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.4 9c.12.37.4.68.77.86.28.14.6.21.92.21H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>
+      </svg>
+    </button>
+  </div>
+  <div class="panel" id="settingsPanel" hidden>
+    <div class="phead"><h3>Настройки</h3>
+      <button class="tbtn" id="settingsClose" aria-label="Закрыть настройки" title="Закрыть">✕</button></div>
+
+    <div class="sgroup">
+      <div class="slabel">Шрифт</div>
+      <div class="seg" role="group" aria-label="Размер шрифта">
+        <button id="fontMinus" aria-label="Уменьшить шрифт">A−</button>
+        <button id="fontPlus" aria-label="Увеличить шрифт">A+</button>
+      </div>
+      <span class="hint" id="fontState">Обычный</span>
+    </div>
+
+    <div class="sgroup">
+      <div class="slabel">Тема</div>
+      <div class="seg" role="group" aria-label="Тема оформления">
+        <button id="themeBtn" aria-pressed="false">Тёмная</button>
+      </div>
+    </div>
+
+    <div class="sgroup">
+      <div class="slabel">Фон и карточки</div>
+      <div class="swatches" id="swatches" role="group" aria-label="Готовые наборы цветов"></div>
+      <div class="colorrow">
+        <label>Фон<input type="color" id="bgColor" value="#f4f0e6"></label>
+        <label>Карточки<input type="color" id="cardColor" value="#fffdf4"></label>
+      </div>
+      <p class="note" style="margin-top:.5rem"><button class="btn ghost small" id="colorReset">Сбросить цвета</button></p>
+    </div>
+
+    <div class="sgroup">
+      <div class="slabel">Материалы для урока</div>
+      <div class="plinks">
+        <a href="#/teacher">Собрать вариант для класса</a>
+        <a href="#/teacher">Печать варианта с ключами</a>
+        <a href="#/sources">Источники и литература</a>
+        <a href="metodichka-dlya-uchitelya.docx" download>Методичка для учителя (.docx)</a>
+      </div>
+    </div>
+
+    <div class="row" style="margin-top:.6rem">
+      <button class="btn small" id="printBtn">Печать</button>
+      <button class="btn ghost small" id="settingsDone">Готово</button>
+    </div>
+  </div>
+</div></header>
+<div class="wrap"><main id="app" tabindex="-1"></main>
+<footer>
+  Учебный проект · числа в заданиях условные · заданий: <span id="cnt"></span><br>
+  <a href="metodichka-dlya-uchitelya.docx" download>Методичка для учителя (.docx)</a> ·
+  <a href="#/sources">Источники</a> ·
+  <a href="#/teacher">Учителю</a> ·
+  <button class="tbtn" id="resetBtn" style="margin-top:6px">Сбросить прогресс</button>
+</footer></div>
+
+<script>
+const TASKS = [{"id": "ep-01", "type": "Естественный прирост", "section": "ep", "level": 1, "text": "За год в Северном регионе родилось 17 200 человек, умерло 8 400 человек. Определите величину естественного прироста (убыли) населения.", "options": ["9 300", "25 600", "−8 800", "8 800"], "answer": 3, "explain": "Естественный прирост = родившиеся − умершие = 17 200 − 8 400 = 8 800 человек.", "steps": ["Формула: ЕП = Р − С", "Подставляем: 17 200 − 8 400", "Считаем: 8 800", "Результат положительный — прирост"], "numeric": true, "answerValue": "8800", "unit": "чел."}, {"id": "ep-02", "type": "Естественный прирост", "section": "ep", "level": 1, "text": "За год в Западной области родилось 12 300 человек, умерло 7 200 человек. Определите величину естественного прироста (убыли) населения.", "options": ["−5 100", "19 500", "5 100", "5 600"], "answer": 2, "explain": "Естественный прирост = родившиеся − умершие = 12 300 − 7 200 = 5 100 человек.", "steps": ["Формула: ЕП = Р − С", "Подставляем: 12 300 − 7 200", "Считаем: 5 100", "Результат положительный — прирост"], "numeric": true, "answerValue": "5100", "unit": "чел."}, {"id": "ep-03", "type": "Естественный прирост", "section": "ep", "level": 1, "text": "За год в Восточной области родилось 18 800 человек, умерло 15 400 человек. Определите величину естественного прироста (убыли) населения.", "options": ["−3 400", "3 400", "34 200", "3 900"], "answer": 1, "explain": "Естественный прирост = родившиеся − умершие = 18 800 − 15 400 = 3 400 человек.", "steps": ["Формула: ЕП = Р − С", "Подставляем: 18 800 − 15 400", "Считаем: 3 400", "Результат положительный — прирост"], "numeric": true, "answerValue": "3400", "unit": "чел."}, {"id": "ep-04", "type": "Естественный прирост", "section": "ep", "level": 1, "text": "За год в Южном регионе родилось 5 600 человек, умерло 17 400 человек. Определите величину естественного прироста (убыли) населения.", "options": ["11 800", "−11 800", "−11 300", "23 000"], "answer": 1, "explain": "Естественный прирост = родившиеся − умершие = 5 600 − 17 400 = −11 800 человек.", "steps": ["Формула: ЕП = Р − С", "Подставляем: 5 600 − 17 400", "Считаем: −11 800", "Знак минус означает естественную убыль"], "numeric": true, "answerValue": "-11800", "unit": "чел."}, {"id": "ep-05", "type": "Естественный прирост", "section": "ep", "level": 1, "text": "За год в Горном районе родилось 22 500 человек, умерло 12 600 человек. Определите величину естественного прироста (убыли) населения.", "options": ["35 100", "10 400", "−9 900", "9 900"], "answer": 3, "explain": "Естественный прирост = родившиеся − умершие = 22 500 − 12 600 = 9 900 человек.", "steps": ["Формула: ЕП = Р − С", "Подставляем: 22 500 − 12 600", "Считаем: 9 900", "Результат положительный — прирост"], "numeric": true, "answerValue": "9900", "unit": "чел."}, {"id": "ep-06", "type": "Естественный прирост", "section": "ep", "level": 1, "text": "За год в Центральном районе родилось 15 600 человек, умерло 24 000 человек. Определите величину естественного прироста (убыли) населения.", "options": ["39 600", "−8 400", "−7 900", "8 400"], "answer": 1, "explain": "Естественный прирост = родившиеся − умершие = 15 600 − 24 000 = −8 400 человек.", "steps": ["Формула: ЕП = Р − С", "Подставляем: 15 600 − 24 000", "Считаем: −8 400", "Знак минус означает естественную убыль"], "numeric": true, "answerValue": "-8400", "unit": "чел."}, {"id": "ep-07", "type": "Естественный прирост", "section": "ep", "level": 1, "text": "За год в Озёрном крае родилось 5 600 человек, умерло 8 600 человек. Определите величину естественного прироста (убыли) населения.", "options": ["3 000", "14 200", "−2 500", "−3 000"], "answer": 3, "explain": "Естественный прирост = родившиеся − умершие = 5 600 − 8 600 = −3 000 человек.", "steps": ["Формула: ЕП = Р − С", "Подставляем: 5 600 − 8 600", "Считаем: −3 000", "Знак минус означает естественную убыль"], "numeric": true, "answerValue": "-3000", "unit": "чел."}, {"id": "ep-08", "type": "Естественный прирост", "section": "ep", "level": 1, "text": "За год в Приморском районе родилось 9 700 человек, умерло 22 900 человек. Определите величину естественного прироста (убыли) населения.", "options": ["−12 700", "13 200", "−13 200", "32 600"], "answer": 2, "explain": "Естественный прирост = родившиеся − умершие = 9 700 − 22 900 = −13 200 человек.", "steps": ["Формула: ЕП = Р − С", "Подставляем: 9 700 − 22 900", "Считаем: −13 200", "Знак минус означает естественную убыль"], "numeric": true, "answerValue": "-13200", "unit": "чел."}, {"id": "ep-09", "type": "Естественный прирост", "section": "ep", "level": 1, "text": "За год в Северном регионе родилось 8 500 человек, умерло 4 900 человек. Определите величину естественного прироста (убыли) населения.", "options": ["−3 600", "3 600", "13 400", "4 100"], "answer": 1, "explain": "Естественный прирост = родившиеся − умершие = 8 500 − 4 900 = 3 600 человек.", "steps": ["Формула: ЕП = Р − С", "Подставляем: 8 500 − 4 900", "Считаем: 3 600", "Результат положительный — прирост"], "numeric": true, "answerValue": "3600", "unit": "чел."}, {"id": "ep-10", "type": "Естественный прирост", "section": "ep", "level": 1, "text": "За год в Западной области родилось 4 300 человек, умерло 11 100 человек. Определите величину естественного прироста (убыли) населения.", "options": ["−6 800", "−6 300", "15 400", "6 800"], "answer": 0, "explain": "Естественный прирост = родившиеся − умершие = 4 300 − 11 100 = −6 800 человек.", "steps": ["Формула: ЕП = Р − С", "Подставляем: 4 300 − 11 100", "Считаем: −6 800", "Знак минус означает естественную убыль"], "numeric": true, "answerValue": "-6800", "unit": "чел."}, {"id": "ep-11", "type": "Естественный прирост", "section": "ep", "level": 1, "text": "За год в Восточной области родилось 11 800 человек, умерло 16 600 человек. Определите величину естественного прироста (убыли) населения.", "options": ["−4 800", "4 800", "−4 300", "28 400"], "answer": 0, "explain": "Естественный прирост = родившиеся − умершие = 11 800 − 16 600 = −4 800 человек.", "steps": ["Формула: ЕП = Р − С", "Подставляем: 11 800 − 16 600", "Считаем: −4 800", "Знак минус означает естественную убыль"], "numeric": true, "answerValue": "-4800", "unit": "чел."}, {"id": "ep-12", "type": "Естественный прирост", "section": "ep", "level": 1, "text": "За год в Южном регионе родилось 23 200 человек, умерло 22 900 человек. Определите величину естественного прироста (убыли) населения.", "options": ["46 100", "800", "−300", "300"], "answer": 3, "explain": "Естественный прирост = родившиеся − умершие = 23 200 − 22 900 = 300 человек.", "steps": ["Формула: ЕП = Р − С", "Подставляем: 23 200 − 22 900", "Считаем: 300", "Результат положительный — прирост"], "numeric": true, "answerValue": "300", "unit": "чел."}, {"id": "ep-13", "type": "Естественный прирост", "section": "ep", "level": 1, "text": "За год в Горном районе родилось 22 700 человек, умерло 12 200 человек. Определите величину естественного прироста (убыли) населения.", "options": ["34 900", "11 000", "10 500", "−10 500"], "answer": 2, "explain": "Естественный прирост = родившиеся − умершие = 22 700 − 12 200 = 10 500 человек.", "steps": ["Формула: ЕП = Р − С", "Подставляем: 22 700 − 12 200", "Считаем: 10 500", "Результат положительный — прирост"], "numeric": true, "answerValue": "10500", "unit": "чел."}, {"id": "ep-14", "type": "Естественный прирост", "section": "ep", "level": 1, "text": "За год в Центральном районе родилось 25 600 человек, умерло 22 600 человек. Определите величину естественного прироста (убыли) населения.", "options": ["3 000", "−3 000", "3 500", "48 200"], "answer": 0, "explain": "Естественный прирост = родившиеся − умершие = 25 600 − 22 600 = 3 000 человек.", "steps": ["Формула: ЕП = Р − С", "Подставляем: 25 600 − 22 600", "Считаем: 3 000", "Результат положительный — прирост"], "numeric": true, "answerValue": "3000", "unit": "чел."}, {"id": "ep-15", "type": "Естественный прирост", "section": "ep", "level": 1, "text": "За год в Озёрном крае родилось 7 400 человек, умерло 14 900 человек. Определите величину естественного прироста (убыли) населения.", "options": ["7 500", "−7 000", "−7 500", "22 300"], "answer": 2, "explain": "Естественный прирост = родившиеся − умершие = 7 400 − 14 900 = −7 500 человек.", "steps": ["Формула: ЕП = Р − С", "Подставляем: 7 400 − 14 900", "Считаем: −7 500", "Знак минус означает естественную убыль"], "numeric": true, "answerValue": "-7500", "unit": "чел."}, {"id": "mp-01", "type": "Миграционный прирост", "section": "mp", "level": 1, "text": "За год в Северном регионе на постоянное место жительства прибыло 11 800 человек, выбыло 12 250 человек. Определите миграционный прирост (убыль).", "options": ["−450", "450", "−1 050", "24 050"], "answer": 0, "explain": "Миграционный прирост = прибывшие − выбывшие = 11 800 − 12 250 = −450 человек.", "steps": ["Формула: МП = П − В", "Подставляем: 11 800 − 12 250", "Считаем: −450", "Отрицательное значение — миграционная убыль"], "numeric": true, "answerValue": "-450", "unit": "чел."}, {"id": "mp-02", "type": "Миграционный прирост", "section": "mp", "level": 1, "text": "За год в Западной области на постоянное место жительства прибыло 20 750 человек, выбыло 18 050 человек. Определите миграционный прирост (убыль).", "options": ["2 700", "38 800", "−2 700", "3 600"], "answer": 0, "explain": "Миграционный прирост = прибывшие − выбывшие = 20 750 − 18 050 = 2 700 человек.", "steps": ["Формула: МП = П − В", "Подставляем: 20 750 − 18 050", "Считаем: 2 700", "Значение положительное — приток"], "numeric": true, "answerValue": "2700", "unit": "чел."}, {"id": "mp-03", "type": "Миграционный прирост", "section": "mp", "level": 1, "text": "За год в Восточной области на постоянное место жительства прибыло 18 050 человек, выбыло 17 600 человек. Определите миграционный прирост (убыль).", "options": ["35 650", "1 350", "450", "−450"], "answer": 2, "explain": "Миграционный прирост = прибывшие − выбывшие = 18 050 − 17 600 = 450 человек.", "steps": ["Формула: МП = П − В", "Подставляем: 18 050 − 17 600", "Считаем: 450", "Значение положительное — приток"], "numeric": true, "answerValue": "450", "unit": "чел."}, {"id": "mp-04", "type": "Миграционный прирост", "section": "mp", "level": 1, "text": "За год в Южном регионе на постоянное место жительства прибыло 20 350 человек, выбыло 6 450 человек. Определите миграционный прирост (убыль).", "options": ["14 800", "−13 900", "13 900", "26 800"], "answer": 2, "explain": "Миграционный прирост = прибывшие − выбывшие = 20 350 − 6 450 = 13 900 человек.", "steps": ["Формула: МП = П − В", "Подставляем: 20 350 − 6 450", "Считаем: 13 900", "Значение положительное — приток"], "numeric": true, "answerValue": "13900", "unit": "чел."}, {"id": "mp-05", "type": "Миграционный прирост", "section": "mp", "level": 1, "text": "За год в Горном районе на постоянное место жительства прибыло 3 000 человек, выбыло 6 150 человек. Определите миграционный прирост (убыль).", "options": ["3 150", "−3 150", "9 150", "−2 250"], "answer": 1, "explain": "Миграционный прирост = прибывшие − выбывшие = 3 000 − 6 150 = −3 150 человек.", "steps": ["Формула: МП = П − В", "Подставляем: 3 000 − 6 150", "Считаем: −3 150", "Отрицательное значение — миграционная убыль"], "numeric": true, "answerValue": "-3150", "unit": "чел."}, {"id": "mp-06", "type": "Миграционный прирост", "section": "mp", "level": 1, "text": "За год в Центральном районе на постоянное место жительства прибыло 15 300 человек, выбыло 12 450 человек. Определите миграционный прирост (убыль).", "options": ["27 750", "−2 850", "3 750", "2 850"], "answer": 3, "explain": "Миграционный прирост = прибывшие − выбывшие = 15 300 − 12 450 = 2 850 человек.", "steps": ["Формула: МП = П − В", "Подставляем: 15 300 − 12 450", "Считаем: 2 850", "Значение положительное — приток"], "numeric": true, "answerValue": "2850", "unit": "чел."}, {"id": "mp-07", "type": "Миграционный прирост", "section": "mp", "level": 1, "text": "За год в Озёрном крае на постоянное место жительства прибыло 17 050 человек, выбыло 10 250 человек. Определите миграционный прирост (убыль).", "options": ["7 700", "27 300", "6 800", "−6 800"], "answer": 2, "explain": "Миграционный прирост = прибывшие − выбывшие = 17 050 − 10 250 = 6 800 человек.", "steps": ["Формула: МП = П − В", "Подставляем: 17 050 − 10 250", "Считаем: 6 800", "Значение положительное — приток"], "numeric": true, "answerValue": "6800", "unit": "чел."}, {"id": "mp-08", "type": "Миграционный прирост", "section": "mp", "level": 1, "text": "За год в Приморском районе на постоянное место жительства прибыло 7 000 человек, выбыло 5 900 человек. Определите миграционный прирост (убыль).", "options": ["−1 100", "2 000", "1 100", "12 900"], "answer": 2, "explain": "Миграционный прирост = прибывшие − выбывшие = 7 000 − 5 900 = 1 100 человек.", "steps": ["Формула: МП = П − В", "Подставляем: 7 000 − 5 900", "Считаем: 1 100", "Значение положительное — приток"], "numeric": true, "answerValue": "1100", "unit": "чел."}, {"id": "mp-09", "type": "Миграционный прирост", "section": "mp", "level": 1, "text": "За год в Северном регионе на постоянное место жительства прибыло 13 350 человек, выбыло 16 150 человек. Определите миграционный прирост (убыль).", "options": ["2 800", "−1 900", "29 500", "−2 800"], "answer": 3, "explain": "Миграционный прирост = прибывшие − выбывшие = 13 350 − 16 150 = −2 800 человек.", "steps": ["Формула: МП = П − В", "Подставляем: 13 350 − 16 150", "Считаем: −2 800", "Отрицательное значение — миграционная убыль"], "numeric": true, "answerValue": "-2800", "unit": "чел."}, {"id": "mp-10", "type": "Миграционный прирост", "section": "mp", "level": 1, "text": "За год в Западной области на постоянное место жительства прибыло 23 700 человек, выбыло 8 100 человек. Определите миграционный прирост (убыль).", "options": ["31 800", "15 600", "16 500", "−15 600"], "answer": 1, "explain": "Миграционный прирост = прибывшие − выбывшие = 23 700 − 8 100 = 15 600 человек.", "steps": ["Формула: МП = П − В", "Подставляем: 23 700 − 8 100", "Считаем: 15 600", "Значение положительное — приток"], "numeric": true, "answerValue": "15600", "unit": "чел."}, {"id": "mp-11", "type": "Миграционный прирост", "section": "mp", "level": 1, "text": "За год в Восточной области на постоянное место жительства прибыло 21 350 человек, выбыло 23 450 человек. Определите миграционный прирост (убыль).", "options": ["2 100", "−2 100", "−1 200", "44 800"], "answer": 1, "explain": "Миграционный прирост = прибывшие − выбывшие = 21 350 − 23 450 = −2 100 человек.", "steps": ["Формула: МП = П − В", "Подставляем: 21 350 − 23 450", "Считаем: −2 100", "Отрицательное значение — миграционная убыль"], "numeric": true, "answerValue": "-2100", "unit": "чел."}, {"id": "mp-12", "type": "Миграционный прирост", "section": "mp", "level": 1, "text": "За год в Южном регионе на постоянное место жительства прибыло 14 850 человек, выбыло 23 200 человек. Определите миграционный прирост (убыль).", "options": ["8 350", "−8 350", "38 050", "−7 450"], "answer": 1, "explain": "Миграционный прирост = прибывшие − выбывшие = 14 850 − 23 200 = −8 350 человек.", "steps": ["Формула: МП = П − В", "Подставляем: 14 850 − 23 200", "Считаем: −8 350", "Отрицательное значение — миграционная убыль"], "numeric": true, "answerValue": "-8350", "unit": "чел."}, {"id": "mp-13", "type": "Миграционный прирост", "section": "mp", "level": 1, "text": "За год в Горном районе на постоянное место жительства прибыло 16 000 человек, выбыло 7 200 человек. Определите миграционный прирост (убыль).", "options": ["23 200", "−8 800", "8 800", "9 700"], "answer": 2, "explain": "Миграционный прирост = прибывшие − выбывшие = 16 000 − 7 200 = 8 800 человек.", "steps": ["Формула: МП = П − В", "Подставляем: 16 000 − 7 200", "Считаем: 8 800", "Значение положительное — приток"], "numeric": true, "answerValue": "8800", "unit": "чел."}, {"id": "mp-14", "type": "Миграционный прирост", "section": "mp", "level": 1, "text": "За год в Центральном районе на постоянное место жительства прибыло 18 300 человек, выбыло 7 300 человек. Определите миграционный прирост (убыль).", "options": ["11 900", "25 600", "−11 000", "11 000"], "answer": 3, "explain": "Миграционный прирост = прибывшие − выбывшие = 18 300 − 7 300 = 11 000 человек.", "steps": ["Формула: МП = П − В", "Подставляем: 18 300 − 7 300", "Считаем: 11 000", "Значение положительное — приток"], "numeric": true, "answerValue": "11000", "unit": "чел."}, {"id": "mp-15", "type": "Миграционный прирост", "section": "mp", "level": 1, "text": "За год в Озёрном крае на постоянное место жительства прибыло 5 200 человек, выбыло 4 000 человек. Определите миграционный прирост (убыль).", "options": ["−1 200", "2 100", "1 200", "9 200"], "answer": 2, "explain": "Миграционный прирост = прибывшие − выбывшие = 5 200 − 4 000 = 1 200 человек.", "steps": ["Формула: МП = П − В", "Подставляем: 5 200 − 4 000", "Считаем: 1 200", "Значение положительное — приток"], "numeric": true, "answerValue": "1200", "unit": "чел."}, {"id": "op-01", "type": "Общий прирост", "section": "op", "level": 2, "text": "За год в Северном регионе естественный прирост составил 500 человек, миграционная убыль — 1 850 человек. Определите общий прирост населения.", "options": ["1 350", "−650", "−1 350", "2 350"], "answer": 2, "explain": "Общий прирост = ЕП + МП = 500 + (−1 850) = −1 350 человек.", "steps": ["Формула: ОП = ЕП + МП", "Подставляем: 500 + (−1 850)", "Считаем: −1 350", "Проверяем знак: если оба слагаемых отрицательны, результат отрицателен"], "numeric": true, "answerValue": "-1350", "unit": "чел."}, {"id": "op-02", "type": "Общий прирост", "section": "op", "level": 2, "text": "За год в Западной области естественный прирост составил 1 650 человек, миграционный прирост — 1 300 человек. Определите общий прирост населения.", "options": ["−2 950", "350", "3 650", "2 950"], "answer": 3, "explain": "Общий прирост = ЕП + МП = 1 650 + (1 300) = 2 950 человек.", "steps": ["Формула: ОП = ЕП + МП", "Подставляем: 1 650 + (1 300)", "Считаем: 2 950", "Проверяем знак: если оба слагаемых отрицательны, результат отрицателен"], "numeric": true, "answerValue": "2950", "unit": "чел."}, {"id": "op-03", "type": "Общий прирост", "section": "op", "level": 2, "text": "За год в Восточной области естественный прирост составил 3 750 человек, миграционный прирост — 3 400 человек. Определите общий прирост населения.", "options": ["7 150", "350", "7 850", "−7 150"], "answer": 0, "explain": "Общий прирост = ЕП + МП = 3 750 + (3 400) = 7 150 человек.", "steps": ["Формула: ОП = ЕП + МП", "Подставляем: 3 750 + (3 400)", "Считаем: 7 150", "Проверяем знак: если оба слагаемых отрицательны, результат отрицателен"], "numeric": true, "answerValue": "7150", "unit": "чел."}, {"id": "op-04", "type": "Общий прирост", "section": "op", "level": 2, "text": "За год в Южном регионе естественный прирост составил 2 850 человек, миграционный прирост — 200 человек. Определите общий прирост населения.", "options": ["−3 050", "3 750", "3 050", "2 650"], "answer": 2, "explain": "Общий прирост = ЕП + МП = 2 850 + (200) = 3 050 человек.", "steps": ["Формула: ОП = ЕП + МП", "Подставляем: 2 850 + (200)", "Считаем: 3 050", "Проверяем знак: если оба слагаемых отрицательны, результат отрицателен"], "numeric": true, "answerValue": "3050", "unit": "чел."}, {"id": "op-05", "type": "Общий прирост", "section": "op", "level": 2, "text": "За год в Горном районе естественный прирост составил 1 650 человек, миграционный прирост — 2 350 человек. Определите общий прирост населения.", "options": ["−4 000", "4 000", "−700", "4 700"], "answer": 1, "explain": "Общий прирост = ЕП + МП = 1 650 + (2 350) = 4 000 человек.", "steps": ["Формула: ОП = ЕП + МП", "Подставляем: 1 650 + (2 350)", "Считаем: 4 000", "Проверяем знак: если оба слагаемых отрицательны, результат отрицателен"], "numeric": true, "answerValue": "4000", "unit": "чел."}, {"id": "op-06", "type": "Общий прирост", "section": "op", "level": 2, "text": "За год в Центральном районе естественная убыль составила 3 800 человек, миграционная убыль — 1 250 человек. Определите общий прирост населения.", "options": ["5 050", "−5 050", "−4 350", "−2 550"], "answer": 1, "explain": "Общий прирост = ЕП + МП = −3 800 + (−1 250) = −5 050 человек.", "steps": ["Формула: ОП = ЕП + МП", "Подставляем: −3 800 + (−1 250)", "Считаем: −5 050", "Проверяем знак: если оба слагаемых отрицательны, результат отрицателен"], "numeric": true, "answerValue": "-5050", "unit": "чел."}, {"id": "op-07", "type": "Общий прирост", "section": "op", "level": 2, "text": "За год в Озёрном крае естественный прирост составил 3 200 человек, миграционная убыль — 450 человек. Определите общий прирост населения.", "options": ["−2 750", "2 750", "3 450", "3 650"], "answer": 1, "explain": "Общий прирост = ЕП + МП = 3 200 + (−450) = 2 750 человек.", "steps": ["Формула: ОП = ЕП + МП", "Подставляем: 3 200 + (−450)", "Считаем: 2 750", "Проверяем знак: если оба слагаемых отрицательны, результат отрицателен"], "numeric": true, "answerValue": "2750", "unit": "чел."}, {"id": "op-08", "type": "Общий прирост", "section": "op", "level": 2, "text": "За год в Приморском районе естественный прирост составил 2 550 человек, миграционный прирост — 1 750 человек. Определите общий прирост населения.", "options": ["4 300", "−4 300", "800", "5 000"], "answer": 0, "explain": "Общий прирост = ЕП + МП = 2 550 + (1 750) = 4 300 человек.", "steps": ["Формула: ОП = ЕП + МП", "Подставляем: 2 550 + (1 750)", "Считаем: 4 300", "Проверяем знак: если оба слагаемых отрицательны, результат отрицателен"], "numeric": true, "answerValue": "4300", "unit": "чел."}, {"id": "op-09", "type": "Общий прирост", "section": "op", "level": 2, "text": "За год в Северном регионе естественный прирост составил 1 800 человек, миграционная убыль — 1 000 человек. Определите общий прирост населения.", "options": ["800", "2 800", "−800", "1 500"], "answer": 0, "explain": "Общий прирост = ЕП + МП = 1 800 + (−1 000) = 800 человек.", "steps": ["Формула: ОП = ЕП + МП", "Подставляем: 1 800 + (−1 000)", "Считаем: 800", "Проверяем знак: если оба слагаемых отрицательны, результат отрицателен"], "numeric": true, "answerValue": "800", "unit": "чел."}, {"id": "op-10", "type": "Общий прирост", "section": "op", "level": 2, "text": "За год в Западной области естественный прирост составил 2 000 человек, миграционная убыль — 950 человек. Определите общий прирост населения.", "options": ["−1 050", "1 050", "1 750", "2 950"], "answer": 1, "explain": "Общий прирост = ЕП + МП = 2 000 + (−950) = 1 050 человек.", "steps": ["Формула: ОП = ЕП + МП", "Подставляем: 2 000 + (−950)", "Считаем: 1 050", "Проверяем знак: если оба слагаемых отрицательны, результат отрицателен"], "numeric": true, "answerValue": "1050", "unit": "чел."}, {"id": "op-11", "type": "Общий прирост", "section": "op", "level": 2, "text": "За год в Восточной области естественная убыль составила 2 850 человек, миграционная убыль — 1 350 человек. Определите общий прирост населения.", "options": ["−3 500", "−1 500", "4 200", "−4 200"], "answer": 3, "explain": "Общий прирост = ЕП + МП = −2 850 + (−1 350) = −4 200 человек.", "steps": ["Формула: ОП = ЕП + МП", "Подставляем: −2 850 + (−1 350)", "Считаем: −4 200", "Проверяем знак: если оба слагаемых отрицательны, результат отрицателен"], "numeric": true, "answerValue": "-4200", "unit": "чел."}, {"id": "op-12", "type": "Общий прирост", "section": "op", "level": 2, "text": "За год в Южном регионе естественная убыль составила 2 050 человек, миграционная убыль — 1 350 человек. Определите общий прирост населения.", "options": ["−2 700", "−3 400", "3 400", "−700"], "answer": 1, "explain": "Общий прирост = ЕП + МП = −2 050 + (−1 350) = −3 400 человек.", "steps": ["Формула: ОП = ЕП + МП", "Подставляем: −2 050 + (−1 350)", "Считаем: −3 400", "Проверяем знак: если оба слагаемых отрицательны, результат отрицателен"], "numeric": true, "answerValue": "-3400", "unit": "чел."}, {"id": "op-13", "type": "Общий прирост", "section": "op", "level": 2, "text": "За год в Горном районе естественный прирост составил 2 400 человек, миграционная убыль — 1 500 человек. Определите общий прирост населения.", "options": ["900", "−900", "1 600", "3 900"], "answer": 0, "explain": "Общий прирост = ЕП + МП = 2 400 + (−1 500) = 900 человек.", "steps": ["Формула: ОП = ЕП + МП", "Подставляем: 2 400 + (−1 500)", "Считаем: 900", "Проверяем знак: если оба слагаемых отрицательны, результат отрицателен"], "numeric": true, "answerValue": "900", "unit": "чел."}, {"id": "op-14", "type": "Общий прирост", "section": "op", "level": 2, "text": "За год в Центральном районе естественный прирост составил 500 человек, миграционная убыль — 2 300 человек. Определите общий прирост населения.", "options": ["1 800", "2 800", "−1 800", "−1 100"], "answer": 2, "explain": "Общий прирост = ЕП + МП = 500 + (−2 300) = −1 800 человек.", "steps": ["Формула: ОП = ЕП + МП", "Подставляем: 500 + (−2 300)", "Считаем: −1 800", "Проверяем знак: если оба слагаемых отрицательны, результат отрицателен"], "numeric": true, "answerValue": "-1800", "unit": "чел."}, {"id": "op-15", "type": "Общий прирост", "section": "op", "level": 2, "text": "За год в Озёрном крае естественный прирост составил 2 600 человек, миграционная убыль — 1 350 человек. Определите общий прирост населения.", "options": ["1 950", "1 250", "3 950", "−1 250"], "answer": 1, "explain": "Общий прирост = ЕП + МП = 2 600 + (−1 350) = 1 250 человек.", "steps": ["Формула: ОП = ЕП + МП", "Подставляем: 2 600 + (−1 350)", "Считаем: 1 250", "Проверяем знак: если оба слагаемых отрицательны, результат отрицателен"], "numeric": true, "answerValue": "1250", "unit": "чел."}, {"id": "dn-01", "type": "Плотность населения", "section": "dn", "level": 2, "text": "Площадь территории Северного региона — 120 тыс. км², численность населения — 1 779 700 человек. Определите среднюю плотность населения. Ответ округлите до целого числа.", "options": ["22", "15", "7", "150"], "answer": 1, "explain": "Плотность = численность : площадь. 1 779 700 : 120 000 ≈ 15 чел./км².", "steps": ["Переводим площадь: 120 тыс. км² = 120 000 км²", "Делим: 1 779 700 : 120 000 ≈ 15", "Округляем до целого", "Проверка: 120 000 × 15 ≈ 1 779 700"], "numeric": true, "answerValue": "15", "unit": "чел./км²"}, {"id": "dn-02", "type": "Плотность населения", "section": "dn", "level": 2, "text": "Площадь территории Западной области — 310 тыс. км², численность населения — 11 178 200 человек. Определите среднюю плотность населения. Ответ округлите до целого числа.", "options": ["360", "43", "18", "36"], "answer": 3, "explain": "Плотность = численность : площадь. 11 178 200 : 310 000 ≈ 36 чел./км².", "steps": ["Переводим площадь: 310 тыс. км² = 310 000 км²", "Делим: 11 178 200 : 310 000 ≈ 36", "Округляем до целого", "Проверка: 310 000 × 36 ≈ 11 178 200"], "numeric": true, "answerValue": "36", "unit": "чел./км²"}, {"id": "dn-03", "type": "Плотность населения", "section": "dn", "level": 2, "text": "Площадь территории Восточной области — 64 тыс. км², численность населения — 2 813 600 человек. Определите среднюю плотность населения. Ответ округлите до целого числа.", "options": ["51", "440", "44", "22"], "answer": 2, "explain": "Плотность = численность : площадь. 2 813 600 : 64 000 ≈ 44 чел./км².", "steps": ["Переводим площадь: 64 тыс. км² = 64 000 км²", "Делим: 2 813 600 : 64 000 ≈ 44", "Округляем до целого", "Проверка: 64 000 × 44 ≈ 2 813 600"], "numeric": true, "answerValue": "44", "unit": "чел./км²"}, {"id": "dn-04", "type": "Плотность населения", "section": "dn", "level": 2, "text": "Площадь территории Южного региона — 47 тыс. км², численность населения — 1 360 200 человек. Определите среднюю плотность населения. Ответ округлите до целого числа.", "options": ["14", "290", "29", "36"], "answer": 2, "explain": "Плотность = численность : площадь. 1 360 200 : 47 000 ≈ 29 чел./км².", "steps": ["Переводим площадь: 47 тыс. км² = 47 000 км²", "Делим: 1 360 200 : 47 000 ≈ 29", "Округляем до целого", "Проверка: 47 000 × 29 ≈ 1 360 200"], "numeric": true, "answerValue": "29", "unit": "чел./км²"}, {"id": "dn-05", "type": "Плотность населения", "section": "dn", "level": 2, "text": "Площадь территории Горного района — 85 тыс. км², численность населения — 2 886 900 человек. Определите среднюю плотность населения. Ответ округлите до целого числа.", "options": ["41", "17", "34", "340"], "answer": 2, "explain": "Плотность = численность : площадь. 2 886 900 : 85 000 ≈ 34 чел./км².", "steps": ["Переводим площадь: 85 тыс. км² = 85 000 км²", "Делим: 2 886 900 : 85 000 ≈ 34", "Округляем до целого", "Проверка: 85 000 × 34 ≈ 2 886 900"], "numeric": true, "answerValue": "34", "unit": "чел./км²"}, {"id": "dn-06", "type": "Плотность населения", "section": "dn", "level": 2, "text": "Площадь территории Центрального района — 210 тыс. км², численность населения — 2 255 900 человек. Определите среднюю плотность населения. Ответ округлите до целого числа.", "options": ["18", "11", "5", "110"], "answer": 1, "explain": "Плотность = численность : площадь. 2 255 900 : 210 000 ≈ 11 чел./км².", "steps": ["Переводим площадь: 210 тыс. км² = 210 000 км²", "Делим: 2 255 900 : 210 000 ≈ 11", "Округляем до целого", "Проверка: 210 000 × 11 ≈ 2 255 900"], "numeric": true, "answerValue": "11", "unit": "чел./км²"}, {"id": "dn-07", "type": "Плотность населения", "section": "dn", "level": 2, "text": "Площадь территории Озёрного края — 18 тыс. км², численность населения — 630 100 человек. Определите среднюю плотность населения. Ответ округлите до целого числа.", "options": ["350", "35", "17", "42"], "answer": 1, "explain": "Плотность = численность : площадь. 630 100 : 18 000 ≈ 35 чел./км².", "steps": ["Переводим площадь: 18 тыс. км² = 18 000 км²", "Делим: 630 100 : 18 000 ≈ 35", "Округляем до целого", "Проверка: 18 000 × 35 ≈ 630 100"], "numeric": true, "answerValue": "35", "unit": "чел./км²"}, {"id": "dn-08", "type": "Плотность населения", "section": "dn", "level": 2, "text": "Площадь территории Приморского района — 64 тыс. км², численность населения — 1 106 200 человек. Определите среднюю плотность населения. Ответ округлите до целого числа.", "options": ["170", "24", "8", "17"], "answer": 3, "explain": "Плотность = численность : площадь. 1 106 200 : 64 000 ≈ 17 чел./км².", "steps": ["Переводим площадь: 64 тыс. км² = 64 000 км²", "Делим: 1 106 200 : 64 000 ≈ 17", "Округляем до целого", "Проверка: 64 000 × 17 ≈ 1 106 200"], "numeric": true, "answerValue": "17", "unit": "чел./км²"}, {"id": "dn-09", "type": "Плотность населения", "section": "dn", "level": 2, "text": "Площадь территории Северного региона — 47 тыс. км², численность населения — 1 822 700 человек. Определите среднюю плотность населения. Ответ округлите до целого числа.", "options": ["46", "19", "39", "390"], "answer": 2, "explain": "Плотность = численность : площадь. 1 822 700 : 47 000 ≈ 39 чел./км².", "steps": ["Переводим площадь: 47 тыс. км² = 47 000 км²", "Делим: 1 822 700 : 47 000 ≈ 39", "Округляем до целого", "Проверка: 47 000 × 39 ≈ 1 822 700"], "numeric": true, "answerValue": "39", "unit": "чел./км²"}, {"id": "dn-10", "type": "Плотность населения", "section": "dn", "level": 2, "text": "Площадь территории Западной области — 310 тыс. км², численность населения — 6 897 500 человек. Определите среднюю плотность населения. Ответ округлите до целого числа.", "options": ["11", "29", "22", "220"], "answer": 2, "explain": "Плотность = численность : площадь. 6 897 500 : 310 000 ≈ 22 чел./км².", "steps": ["Переводим площадь: 310 тыс. км² = 310 000 км²", "Делим: 6 897 500 : 310 000 ≈ 22", "Округляем до целого", "Проверка: 310 000 × 22 ≈ 6 897 500"], "numeric": true, "answerValue": "22", "unit": "чел./км²"}, {"id": "dn-11", "type": "Плотность населения", "section": "dn", "level": 2, "text": "Площадь территории Восточной области — 85 тыс. км², численность населения — 3 563 300 человек. Определите среднюю плотность населения. Ответ округлите до целого числа.", "options": ["21", "420", "42", "49"], "answer": 2, "explain": "Плотность = численность : площадь. 3 563 300 : 85 000 ≈ 42 чел./км².", "steps": ["Переводим площадь: 85 тыс. км² = 85 000 км²", "Делим: 3 563 300 : 85 000 ≈ 42", "Округляем до целого", "Проверка: 85 000 × 42 ≈ 3 563 300"], "numeric": true, "answerValue": "42", "unit": "чел./км²"}, {"id": "dn-12", "type": "Плотность населения", "section": "dn", "level": 2, "text": "Площадь территории Южного региона — 26 тыс. км², численность населения — 913 300 человек. Определите среднюю плотность населения. Ответ округлите до целого числа.", "options": ["17", "350", "35", "42"], "answer": 2, "explain": "Плотность = численность : площадь. 913 300 : 26 000 ≈ 35 чел./км².", "steps": ["Переводим площадь: 26 тыс. км² = 26 000 км²", "Делим: 913 300 : 26 000 ≈ 35", "Округляем до целого", "Проверка: 26 000 × 35 ≈ 913 300"], "numeric": true, "answerValue": "35", "unit": "чел./км²"}, {"id": "dn-13", "type": "Плотность населения", "section": "dn", "level": 2, "text": "Площадь территории Горного района — 85 тыс. км², численность населения — 4 488 600 человек. Определите среднюю плотность населения. Ответ округлите до целого числа.", "options": ["530", "60", "26", "53"], "answer": 3, "explain": "Плотность = численность : площадь. 4 488 600 : 85 000 ≈ 53 чел./км².", "steps": ["Переводим площадь: 85 тыс. км² = 85 000 км²", "Делим: 4 488 600 : 85 000 ≈ 53", "Округляем до целого", "Проверка: 85 000 × 53 ≈ 4 488 600"], "numeric": true, "answerValue": "53", "unit": "чел./км²"}, {"id": "dn-14", "type": "Плотность населения", "section": "dn", "level": 2, "text": "Площадь территории Центрального района — 150 тыс. км², численность населения — 7 171 300 человек. Определите среднюю плотность населения. Ответ округлите до целого числа.", "options": ["24", "480", "55", "48"], "answer": 3, "explain": "Плотность = численность : площадь. 7 171 300 : 150 000 ≈ 48 чел./км².", "steps": ["Переводим площадь: 150 тыс. км² = 150 000 км²", "Делим: 7 171 300 : 150 000 ≈ 48", "Округляем до целого", "Проверка: 150 000 × 48 ≈ 7 171 300"], "numeric": true, "answerValue": "48", "unit": "чел./км²"}, {"id": "dn-15", "type": "Плотность населения", "section": "dn", "level": 2, "text": "Площадь территории Озёрного края — 120 тыс. км², численность населения — 5 314 100 человек. Определите среднюю плотность населения. Ответ округлите до целого числа.", "options": ["440", "44", "22", "51"], "answer": 1, "explain": "Плотность = численность : площадь. 5 314 100 : 120 000 ≈ 44 чел./км².", "steps": ["Переводим площадь: 120 тыс. км² = 120 000 км²", "Делим: 5 314 100 : 120 000 ≈ 44", "Округляем до целого", "Проверка: 120 000 × 44 ≈ 5 314 100"], "numeric": true, "answerValue": "44", "unit": "чел./км²"}, {"id": "ur-01", "type": "Доля городского населения", "section": "ur", "level": 2, "text": "Численность населения Северного региона — 777 000 человек, из них 629 370 проживает в городских населённых пунктах. Определите долю городского населения.", "options": ["81 %", "91 %", "19 %", "66 %"], "answer": 0, "explain": "Доля = городское : всё население × 100 = 629 370 : 777 000 × 100 ≈ 81 %.", "steps": ["Часть делим на целое", "629 370 : 777 000 = 0,81", "Умножаем на 100", "Получаем 81 %"], "numeric": true, "answerValue": "81", "unit": "%"}, {"id": "ur-02", "type": "Доля городского населения", "section": "ur", "level": 2, "text": "Численность населения Западной области — 918 000 человек, из них 679 320 проживает в городских населённых пунктах. Определите долю городского населения.", "options": ["84 %", "74 %", "59 %", "26 %"], "answer": 1, "explain": "Доля = городское : всё население × 100 = 679 320 : 918 000 × 100 ≈ 74 %.", "steps": ["Часть делим на целое", "679 320 : 918 000 = 0,74", "Умножаем на 100", "Получаем 74 %"], "numeric": true, "answerValue": "74", "unit": "%"}, {"id": "ur-03", "type": "Доля городского населения", "section": "ur", "level": 2, "text": "Численность населения Восточной области — 2 913 000 человек, из них 1 281 720 проживает в городских населённых пунктах. Определите долю городского населения.", "options": ["56 %", "29 %", "44 %", "54 %"], "answer": 2, "explain": "Доля = городское : всё население × 100 = 1 281 720 : 2 913 000 × 100 ≈ 44 %.", "steps": ["Часть делим на целое", "1 281 720 : 2 913 000 = 0,44", "Умножаем на 100", "Получаем 44 %"], "numeric": true, "answerValue": "44", "unit": "%"}, {"id": "ur-04", "type": "Доля городского населения", "section": "ur", "level": 2, "text": "Численность населения Южного региона — 611 000 человек, из них 494 910 проживает в городских населённых пунктах. Определите долю городского населения.", "options": ["91 %", "19 %", "66 %", "81 %"], "answer": 3, "explain": "Доля = городское : всё население × 100 = 494 910 : 611 000 × 100 ≈ 81 %.", "steps": ["Часть делим на целое", "494 910 : 611 000 = 0,81", "Умножаем на 100", "Получаем 81 %"], "numeric": true, "answerValue": "81", "unit": "%"}, {"id": "ur-05", "type": "Доля городского населения", "section": "ur", "level": 2, "text": "Численность населения Горного района — 1 596 000 человек, из них 813 960 проживает в городских населённых пунктах. Определите долю городского населения.", "options": ["61 %", "51 %", "49 %", "36 %"], "answer": 1, "explain": "Доля = городское : всё население × 100 = 813 960 : 1 596 000 × 100 ≈ 51 %.", "steps": ["Часть делим на целое", "813 960 : 1 596 000 = 0,51", "Умножаем на 100", "Получаем 51 %"], "numeric": true, "answerValue": "51", "unit": "%"}, {"id": "ur-06", "type": "Доля городского населения", "section": "ur", "level": 2, "text": "Численность населения Центрального района — 2 504 000 человек, из них 1 852 960 проживает в городских населённых пунктах. Определите долю городского населения.", "options": ["59 %", "26 %", "74 %", "84 %"], "answer": 2, "explain": "Доля = городское : всё население × 100 = 1 852 960 : 2 504 000 × 100 ≈ 74 %.", "steps": ["Часть делим на целое", "1 852 960 : 2 504 000 = 0,74", "Умножаем на 100", "Получаем 74 %"], "numeric": true, "answerValue": "74", "unit": "%"}, {"id": "ur-07", "type": "Доля городского населения", "section": "ur", "level": 2, "text": "Численность населения Озёрного края — 989 000 человек, из них 652 740 проживает в городских населённых пунктах. Определите долю городского населения.", "options": ["76 %", "66 %", "34 %", "51 %"], "answer": 1, "explain": "Доля = городское : всё население × 100 = 652 740 : 989 000 × 100 ≈ 66 %.", "steps": ["Часть делим на целое", "652 740 : 989 000 = 0,66", "Умножаем на 100", "Получаем 66 %"], "numeric": true, "answerValue": "66", "unit": "%"}, {"id": "ur-08", "type": "Доля городского населения", "section": "ur", "level": 2, "text": "Численность населения Приморского района — 1 443 000 человек, из них 1 111 110 проживает в городских населённых пунктах. Определите долю городского населения.", "options": ["23 %", "87 %", "62 %", "77 %"], "answer": 3, "explain": "Доля = городское : всё население × 100 = 1 111 110 : 1 443 000 × 100 ≈ 77 %.", "steps": ["Часть делим на целое", "1 111 110 : 1 443 000 = 0,77", "Умножаем на 100", "Получаем 77 %"], "numeric": true, "answerValue": "77", "unit": "%"}, {"id": "ur-09", "type": "Доля городского населения", "section": "ur", "level": 2, "text": "Численность населения Северного региона — 995 000 человек, из них 786 050 проживает в городских населённых пунктах. Определите долю городского населения.", "options": ["64 %", "79 %", "21 %", "89 %"], "answer": 1, "explain": "Доля = городское : всё население × 100 = 786 050 : 995 000 × 100 ≈ 79 %.", "steps": ["Часть делим на целое", "786 050 : 995 000 = 0,79", "Умножаем на 100", "Получаем 79 %"], "numeric": true, "answerValue": "79", "unit": "%"}, {"id": "ur-10", "type": "Доля городского населения", "section": "ur", "level": 2, "text": "Численность населения Западной области — 2 194 000 человек, из них 1 535 800 проживает в городских населённых пунктах. Определите долю городского населения.", "options": ["55 %", "80 %", "70 %", "30 %"], "answer": 2, "explain": "Доля = городское : всё население × 100 = 1 535 800 : 2 194 000 × 100 ≈ 70 %.", "steps": ["Часть делим на целое", "1 535 800 : 2 194 000 = 0,7", "Умножаем на 100", "Получаем 70 %"], "numeric": true, "answerValue": "70", "unit": "%"}, {"id": "ur-11", "type": "Доля городского населения", "section": "ur", "level": 2, "text": "Численность населения Восточной области — 3 095 000 человек, из них 2 445 050 проживает в городских населённых пунктах. Определите долю городского населения.", "options": ["21 %", "64 %", "89 %", "79 %"], "answer": 3, "explain": "Доля = городское : всё население × 100 = 2 445 050 : 3 095 000 × 100 ≈ 79 %.", "steps": ["Часть делим на целое", "2 445 050 : 3 095 000 = 0,79", "Умножаем на 100", "Получаем 79 %"], "numeric": true, "answerValue": "79", "unit": "%"}, {"id": "ur-12", "type": "Доля городского населения", "section": "ur", "level": 2, "text": "Численность населения Южного региона — 1 670 000 человек, из них 1 202 400 проживает в городских населённых пунктах. Определите долю городского населения.", "options": ["82 %", "72 %", "28 %", "57 %"], "answer": 1, "explain": "Доля = городское : всё население × 100 = 1 202 400 : 1 670 000 × 100 ≈ 72 %.", "steps": ["Часть делим на целое", "1 202 400 : 1 670 000 = 0,72", "Умножаем на 100", "Получаем 72 %"], "numeric": true, "answerValue": "72", "unit": "%"}, {"id": "ur-13", "type": "Доля городского населения", "section": "ur", "level": 2, "text": "Численность населения Горного района — 624 000 человек, из них 268 320 проживает в городских населённых пунктах. Определите долю городского населения.", "options": ["28 %", "57 %", "53 %", "43 %"], "answer": 3, "explain": "Доля = городское : всё население × 100 = 268 320 : 624 000 × 100 ≈ 43 %.", "steps": ["Часть делим на целое", "268 320 : 624 000 = 0,43", "Умножаем на 100", "Получаем 43 %"], "numeric": true, "answerValue": "43", "unit": "%"}, {"id": "ur-14", "type": "Доля городского населения", "section": "ur", "level": 2, "text": "Численность населения Центрального района — 1 005 000 человек, из них 482 400 проживает в городских населённых пунктах. Определите долю городского населения.", "options": ["52 %", "58 %", "48 %", "33 %"], "answer": 2, "explain": "Доля = городское : всё население × 100 = 482 400 : 1 005 000 × 100 ≈ 48 %.", "steps": ["Часть делим на целое", "482 400 : 1 005 000 = 0,48", "Умножаем на 100", "Получаем 48 %"], "numeric": true, "answerValue": "48", "unit": "%"}, {"id": "ur-15", "type": "Доля городского населения", "section": "ur", "level": 2, "text": "Численность населения Озёрного края — 788 000 человек, из них 346 720 проживает в городских населённых пунктах. Определите долю городского населения.", "options": ["44 %", "29 %", "54 %", "56 %"], "answer": 0, "explain": "Доля = городское : всё население × 100 = 346 720 : 788 000 × 100 ≈ 44 %.", "steps": ["Часть делим на целое", "346 720 : 788 000 = 0,44", "Умножаем на 100", "Получаем 44 %"], "numeric": true, "answerValue": "44", "unit": "%"}, {"id": "cp-01", "type": "Сравнение регионов", "section": "cp", "level": 2, "text": "За год в трёх областях зафиксированы значения естественного прироста: область А — −4,7 ‰, область Б — −6,3 ‰, область В — −6,6 ‰. В какой области наблюдался наибольший естественный прирост?", "options": ["область Б", "область А", "во всех областях одинаковый", "область В"], "answer": 1, "explain": "Наибольшее значение — −4,7 ‰ (область А). Промилле означает прирост на каждую тысячу жителей.", "steps": ["Сравниваем числа с учётом знака", "Для отрицательных значений больше то, что ближе к нулю", "Наибольшее: область А"], "numeric": false, "answerValue": "область А", "unit": ""}, {"id": "cp-02", "type": "Сравнение регионов", "section": "cp", "level": 2, "text": "За год в трёх областях зафиксированы значения естественного прироста: область А — −0,4 ‰, область Б — 3,5 ‰, область В — −1,6 ‰. В какой области наблюдался наибольший естественный прирост?", "options": ["область Б", "область А", "во всех областях одинаковый", "область В"], "answer": 0, "explain": "Наибольшее значение — 3,5 ‰ (область Б). Промилле означает прирост на каждую тысячу жителей.", "steps": ["Сравниваем числа с учётом знака", "Для отрицательных значений больше то, что ближе к нулю", "Наибольшее: область Б"], "numeric": false, "answerValue": "область Б", "unit": ""}, {"id": "cp-03", "type": "Сравнение регионов", "section": "cp", "level": 2, "text": "За год в трёх областях зафиксированы значения естественного прироста: область А — 4,2 ‰, область Б — −1,0 ‰, область В — −6,5 ‰. В какой области наблюдался наибольший естественный прирост?", "options": ["область А", "во всех областях одинаковый", "область В", "область Б"], "answer": 0, "explain": "Наибольшее значение — 4,2 ‰ (область А). Промилле означает прирост на каждую тысячу жителей.", "steps": ["Сравниваем числа с учётом знака", "Для отрицательных значений больше то, что ближе к нулю", "Наибольшее: область А"], "numeric": false, "answerValue": "область А", "unit": ""}, {"id": "cp-04", "type": "Сравнение регионов", "section": "cp", "level": 2, "text": "За год в трёх областях зафиксированы значения естественного прироста: область А — −3,5 ‰, область Б — 1,2 ‰, область В — −6,5 ‰. В какой области наблюдался наибольший естественный прирост?", "options": ["область А", "во всех областях одинаковый", "область Б", "область В"], "answer": 2, "explain": "Наибольшее значение — 1,2 ‰ (область Б). Промилле означает прирост на каждую тысячу жителей.", "steps": ["Сравниваем числа с учётом знака", "Для отрицательных значений больше то, что ближе к нулю", "Наибольшее: область Б"], "numeric": false, "answerValue": "область Б", "unit": ""}, {"id": "cp-05", "type": "Сравнение регионов", "section": "cp", "level": 2, "text": "За год в трёх областях зафиксированы значения естественного прироста: область А — 1,2 ‰, область Б — 2,4 ‰, область В — −2,7 ‰. В какой области наблюдался наибольший естественный прирост?", "options": ["область А", "во всех областях одинаковый", "область В", "область Б"], "answer": 3, "explain": "Наибольшее значение — 2,4 ‰ (область Б). Промилле означает прирост на каждую тысячу жителей.", "steps": ["Сравниваем числа с учётом знака", "Для отрицательных значений больше то, что ближе к нулю", "Наибольшее: область Б"], "numeric": false, "answerValue": "область Б", "unit": ""}, {"id": "cp-06", "type": "Сравнение регионов", "section": "cp", "level": 2, "text": "За год в трёх областях зафиксированы значения естественного прироста: область А — 3,7 ‰, область Б — 4,7 ‰, область В — −5,7 ‰. В какой области наблюдался наибольший естественный прирост?", "options": ["область В", "область А", "во всех областях одинаковый", "область Б"], "answer": 3, "explain": "Наибольшее значение — 4,7 ‰ (область Б). Промилле означает прирост на каждую тысячу жителей.", "steps": ["Сравниваем числа с учётом знака", "Для отрицательных значений больше то, что ближе к нулю", "Наибольшее: область Б"], "numeric": false, "answerValue": "область Б", "unit": ""}, {"id": "cp-07", "type": "Сравнение регионов", "section": "cp", "level": 2, "text": "За год в трёх областях зафиксированы значения естественного прироста: область А — −1,9 ‰, область Б — 2,6 ‰, область В — −6,8 ‰. В какой области наблюдался наибольший естественный прирост?", "options": ["область Б", "область В", "область А", "во всех областях одинаковый"], "answer": 0, "explain": "Наибольшее значение — 2,6 ‰ (область Б). Промилле означает прирост на каждую тысячу жителей.", "steps": ["Сравниваем числа с учётом знака", "Для отрицательных значений больше то, что ближе к нулю", "Наибольшее: область Б"], "numeric": false, "answerValue": "область Б", "unit": ""}, {"id": "cp-08", "type": "Сравнение регионов", "section": "cp", "level": 2, "text": "За год в трёх областях зафиксированы значения естественного прироста: область А — −6,1 ‰, область Б — −2,2 ‰, область В — 1,2 ‰. В какой области наблюдался наибольший естественный прирост?", "options": ["область А", "во всех областях одинаковый", "область Б", "область В"], "answer": 3, "explain": "Наибольшее значение — 1,2 ‰ (область В). Промилле означает прирост на каждую тысячу жителей.", "steps": ["Сравниваем числа с учётом знака", "Для отрицательных значений больше то, что ближе к нулю", "Наибольшее: область В"], "numeric": false, "answerValue": "область В", "unit": ""}, {"id": "cp-09", "type": "Сравнение регионов", "section": "cp", "level": 2, "text": "За год в трёх областях зафиксированы значения естественного прироста: область А — −6,9 ‰, область Б — 3,5 ‰, область В — 0,1 ‰. В какой области наблюдался наибольший естественный прирост?", "options": ["область А", "область Б", "область В", "во всех областях одинаковый"], "answer": 1, "explain": "Наибольшее значение — 3,5 ‰ (область Б). Промилле означает прирост на каждую тысячу жителей.", "steps": ["Сравниваем числа с учётом знака", "Для отрицательных значений больше то, что ближе к нулю", "Наибольшее: область Б"], "numeric": false, "answerValue": "область Б", "unit": ""}, {"id": "cp-10", "type": "Сравнение регионов", "section": "cp", "level": 2, "text": "За год в трёх областях зафиксированы значения естественного прироста: область А — 2,6 ‰, область Б — −5,8 ‰, область В — 1,0 ‰. В какой области наблюдался наибольший естественный прирост?", "options": ["во всех областях одинаковый", "область Б", "область А", "область В"], "answer": 2, "explain": "Наибольшее значение — 2,6 ‰ (область А). Промилле означает прирост на каждую тысячу жителей.", "steps": ["Сравниваем числа с учётом знака", "Для отрицательных значений больше то, что ближе к нулю", "Наибольшее: область А"], "numeric": false, "answerValue": "область А", "unit": ""}, {"id": "cp-11", "type": "Сравнение регионов", "section": "cp", "level": 2, "text": "За год в трёх областях зафиксированы значения естественного прироста: область А — −2,2 ‰, область Б — −3,1 ‰, область В — −6,9 ‰. В какой области наблюдался наибольший естественный прирост?", "options": ["область А", "область В", "во всех областях одинаковый", "область Б"], "answer": 0, "explain": "Наибольшее значение — −2,2 ‰ (область А). Промилле означает прирост на каждую тысячу жителей.", "steps": ["Сравниваем числа с учётом знака", "Для отрицательных значений больше то, что ближе к нулю", "Наибольшее: область А"], "numeric": false, "answerValue": "область А", "unit": ""}, {"id": "cp-12", "type": "Сравнение регионов", "section": "cp", "level": 2, "text": "За год в трёх областях зафиксированы значения естественного прироста: область А — 2,6 ‰, область Б — −3,6 ‰, область В — 2,0 ‰. В какой области наблюдался наибольший естественный прирост?", "options": ["область А", "область В", "область Б", "во всех областях одинаковый"], "answer": 0, "explain": "Наибольшее значение — 2,6 ‰ (область А). Промилле означает прирост на каждую тысячу жителей.", "steps": ["Сравниваем числа с учётом знака", "Для отрицательных значений больше то, что ближе к нулю", "Наибольшее: область А"], "numeric": false, "answerValue": "область А", "unit": ""}, {"id": "cp-13", "type": "Сравнение регионов", "section": "cp", "level": 2, "text": "За год в трёх областях зафиксированы значения естественного прироста: область А — −4,3 ‰, область Б — 3,6 ‰, область В — −6,9 ‰. В какой области наблюдался наибольший естественный прирост?", "options": ["во всех областях одинаковый", "область Б", "область В", "область А"], "answer": 1, "explain": "Наибольшее значение — 3,6 ‰ (область Б). Промилле означает прирост на каждую тысячу жителей.", "steps": ["Сравниваем числа с учётом знака", "Для отрицательных значений больше то, что ближе к нулю", "Наибольшее: область Б"], "numeric": false, "answerValue": "область Б", "unit": ""}, {"id": "cp-14", "type": "Сравнение регионов", "section": "cp", "level": 2, "text": "За год в трёх областях зафиксированы значения естественного прироста: область А — −4,1 ‰, область Б — −1,4 ‰, область В — 1,4 ‰. В какой области наблюдался наибольший естественный прирост?", "options": ["область Б", "во всех областях одинаковый", "область А", "область В"], "answer": 3, "explain": "Наибольшее значение — 1,4 ‰ (область В). Промилле означает прирост на каждую тысячу жителей.", "steps": ["Сравниваем числа с учётом знака", "Для отрицательных значений больше то, что ближе к нулю", "Наибольшее: область В"], "numeric": false, "answerValue": "область В", "unit": ""}, {"id": "cp-15", "type": "Сравнение регионов", "section": "cp", "level": 2, "text": "За год в трёх областях зафиксированы значения естественного прироста: область А — 0,9 ‰, область Б — −5,3 ‰, область В — −6,6 ‰. В какой области наблюдался наибольший естественный прирост?", "options": ["область В", "область Б", "во всех областях одинаковый", "область А"], "answer": 3, "explain": "Наибольшее значение — 0,9 ‰ (область А). Промилле означает прирост на каждую тысячу жителей.", "steps": ["Сравниваем числа с учётом знака", "Для отрицательных значений больше то, что ближе к нулю", "Наибольшее: область А"], "numeric": false, "answerValue": "область А", "unit": ""}, {"id": "py-01", "type": "Половозрастная структура", "section": "pyr", "level": 2, "text": "Численность населения Северного региона — 21 540 000 человек, из них 2 584 800 — молодёжь 15–29 лет. Определите долю этой группы в населении.", "options": ["6 %", "88 %", "12 %", "20 %"], "answer": 2, "explain": "Доля = 2 584 800 : 21 540 000 × 100 ≈ 12 %.", "steps": ["Делим группу на всё население", "2 584 800 : 21 540 000 ≈ 0,12", "Умножаем на 100", "Получаем 12 %"], "numeric": true, "answerValue": "12", "unit": "%"}, {"id": "py-02", "type": "Половозрастная структура", "section": "pyr", "level": 2, "text": "Численность населения Западной области — 25 710 000 человек, из них 3 599 400 — дети до 16 лет. Определите долю этой группы в населении.", "options": ["14 %", "8 %", "86 %", "22 %"], "answer": 0, "explain": "Доля = 3 599 400 : 25 710 000 × 100 ≈ 14 %.", "steps": ["Делим группу на всё население", "3 599 400 : 25 710 000 ≈ 0,14", "Умножаем на 100", "Получаем 14 %"], "numeric": true, "answerValue": "14", "unit": "%"}, {"id": "py-03", "type": "Половозрастная структура", "section": "pyr", "level": 2, "text": "Численность населения Восточной области — 19 120 000 человек, из них 5 544 800 — дети до 16 лет. Определите долю этой группы в населении.", "options": ["37 %", "23 %", "71 %", "29 %"], "answer": 3, "explain": "Доля = 5 544 800 : 19 120 000 × 100 ≈ 29 %.", "steps": ["Делим группу на всё население", "5 544 800 : 19 120 000 ≈ 0,29", "Умножаем на 100", "Получаем 29 %"], "numeric": true, "answerValue": "29", "unit": "%"}, {"id": "py-04", "type": "Половозрастная структура", "section": "pyr", "level": 2, "text": "Численность населения Южного региона — 20 740 000 человек, из них 2 488 800 — население старше трудоспособного возраста. Определите долю этой группы в населении.", "options": ["20 %", "88 %", "12 %", "6 %"], "answer": 2, "explain": "Доля = 2 488 800 : 20 740 000 × 100 ≈ 12 %.", "steps": ["Делим группу на всё население", "2 488 800 : 20 740 000 ≈ 0,12", "Умножаем на 100", "Получаем 12 %"], "numeric": true, "answerValue": "12", "unit": "%"}, {"id": "py-05", "type": "Половозрастная структура", "section": "pyr", "level": 2, "text": "Численность населения Горного района — 12 680 000 человек, из них 2 028 800 — молодёжь 15–29 лет. Определите долю этой группы в населении.", "options": ["24 %", "10 %", "84 %", "16 %"], "answer": 3, "explain": "Доля = 2 028 800 : 12 680 000 × 100 ≈ 16 %.", "steps": ["Делим группу на всё население", "2 028 800 : 12 680 000 ≈ 0,16", "Умножаем на 100", "Получаем 16 %"], "numeric": true, "answerValue": "16", "unit": "%"}, {"id": "py-06", "type": "Половозрастная структура", "section": "pyr", "level": 2, "text": "Численность населения Центрального района — 17 250 000 человек, из них 5 002 500 — население старше трудоспособного возраста. Определите долю этой группы в населении.", "options": ["23 %", "37 %", "29 %", "71 %"], "answer": 2, "explain": "Доля = 5 002 500 : 17 250 000 × 100 ≈ 29 %.", "steps": ["Делим группу на всё население", "5 002 500 : 17 250 000 ≈ 0,29", "Умножаем на 100", "Получаем 29 %"], "numeric": true, "answerValue": "29", "unit": "%"}, {"id": "py-07", "type": "Половозрастная структура", "section": "pyr", "level": 2, "text": "Численность населения Озёрного края — 2 710 000 человек, из них 243 900 — дети до 16 лет. Определите долю этой группы в населении.", "options": ["9 %", "3 %", "91 %", "17 %"], "answer": 0, "explain": "Доля = 243 900 : 2 710 000 × 100 ≈ 9 %.", "steps": ["Делим группу на всё население", "243 900 : 2 710 000 ≈ 0,09", "Умножаем на 100", "Получаем 9 %"], "numeric": true, "answerValue": "9", "unit": "%"}, {"id": "py-08", "type": "Половозрастная структура", "section": "pyr", "level": 2, "text": "Численность населения Приморского района — 24 880 000 человек, из них 2 239 200 — дети до 16 лет. Определите долю этой группы в населении.", "options": ["91 %", "9 %", "3 %", "17 %"], "answer": 1, "explain": "Доля = 2 239 200 : 24 880 000 × 100 ≈ 9 %.", "steps": ["Делим группу на всё население", "2 239 200 : 24 880 000 ≈ 0,09", "Умножаем на 100", "Получаем 9 %"], "numeric": true, "answerValue": "9", "unit": "%"}, {"id": "py-09", "type": "Половозрастная структура", "section": "pyr", "level": 2, "text": "Численность населения Северного региона — 11 540 000 человек, из них 3 577 400 — дети до 16 лет. Определите долю этой группы в населении.", "options": ["25 %", "31 %", "69 %", "39 %"], "answer": 1, "explain": "Доля = 3 577 400 : 11 540 000 × 100 ≈ 31 %.", "steps": ["Делим группу на всё население", "3 577 400 : 11 540 000 ≈ 0,31", "Умножаем на 100", "Получаем 31 %"], "numeric": true, "answerValue": "31", "unit": "%"}, {"id": "py-10", "type": "Половозрастная структура", "section": "pyr", "level": 2, "text": "Численность населения Западной области — 13 000 000 человек, из них 2 860 000 — дети до 16 лет. Определите долю этой группы в населении.", "options": ["22 %", "78 %", "30 %", "16 %"], "answer": 0, "explain": "Доля = 2 860 000 : 13 000 000 × 100 ≈ 22 %.", "steps": ["Делим группу на всё население", "2 860 000 : 13 000 000 ≈ 0,22", "Умножаем на 100", "Получаем 22 %"], "numeric": true, "answerValue": "22", "unit": "%"}, {"id": "py-11", "type": "Половозрастная структура", "section": "pyr", "level": 2, "text": "Численность населения Восточной области — 19 630 000 человек, из них 1 766 700 — население старше трудоспособного возраста. Определите долю этой группы в населении.", "options": ["9 %", "91 %", "17 %", "3 %"], "answer": 0, "explain": "Доля = 1 766 700 : 19 630 000 × 100 ≈ 9 %.", "steps": ["Делим группу на всё население", "1 766 700 : 19 630 000 ≈ 0,09", "Умножаем на 100", "Получаем 9 %"], "numeric": true, "answerValue": "9", "unit": "%"}, {"id": "py-12", "type": "Половозрастная структура", "section": "pyr", "level": 2, "text": "Численность населения Южного региона — 20 580 000 человек, из них 4 116 000 — население старше трудоспособного возраста. Определите долю этой группы в населении.", "options": ["14 %", "28 %", "80 %", "20 %"], "answer": 3, "explain": "Доля = 4 116 000 : 20 580 000 × 100 ≈ 20 %.", "steps": ["Делим группу на всё население", "4 116 000 : 20 580 000 ≈ 0,2", "Умножаем на 100", "Получаем 20 %"], "numeric": true, "answerValue": "20", "unit": "%"}, {"id": "py-13", "type": "Половозрастная структура", "section": "pyr", "level": 2, "text": "Численность населения Горного района — 13 990 000 человек, из них 1 538 900 — дети до 16 лет. Определите долю этой группы в населении.", "options": ["11 %", "5 %", "19 %", "89 %"], "answer": 0, "explain": "Доля = 1 538 900 : 13 990 000 × 100 ≈ 11 %.", "steps": ["Делим группу на всё население", "1 538 900 : 13 990 000 ≈ 0,11", "Умножаем на 100", "Получаем 11 %"], "numeric": true, "answerValue": "11", "unit": "%"}, {"id": "py-14", "type": "Половозрастная структура", "section": "pyr", "level": 2, "text": "Численность населения Центрального района — 2 190 000 человек, из них 328 500 — дети до 16 лет. Определите долю этой группы в населении.", "options": ["9 %", "23 %", "15 %", "85 %"], "answer": 2, "explain": "Доля = 328 500 : 2 190 000 × 100 ≈ 15 %.", "steps": ["Делим группу на всё население", "328 500 : 2 190 000 ≈ 0,15", "Умножаем на 100", "Получаем 15 %"], "numeric": true, "answerValue": "15", "unit": "%"}, {"id": "py-15", "type": "Половозрастная структура", "section": "pyr", "level": 2, "text": "Численность населения Озёрного края — 13 420 000 человек, из них 3 891 800 — дети до 16 лет. Определите долю этой группы в населении.", "options": ["37 %", "71 %", "23 %", "29 %"], "answer": 3, "explain": "Доля = 3 891 800 : 13 420 000 × 100 ≈ 29 %.", "steps": ["Делим группу на всё население", "3 891 800 : 13 420 000 ≈ 0,29", "Умножаем на 100", "Получаем 29 %"], "numeric": true, "answerValue": "29", "unit": "%"}, {"id": "dy-01", "type": "Динамика численности", "section": "dyn", "level": 2, "text": "На начало года численность населения Северного региона составляла 1 271 000 человек, на конец года — 1 321 000 человек. Определите общий прирост населения за год.", "options": ["47 000", "50 000", "−50 000", "55 000"], "answer": 1, "explain": "Общий прирост = численность на конец − численность на начало = 1 321 000 − 1 271 000 = 50 000 человек.", "steps": ["Берём численность на конец и на начало года", "Вычитаем: 1 321 000 − 1 271 000", "Получаем: 50 000", "Отрицательный результат — убыль населения"], "numeric": true, "answerValue": "50000", "unit": "чел."}, {"id": "dy-02", "type": "Динамика численности", "section": "dyn", "level": 2, "text": "На начало года численность населения Западной области составляла 2 710 000 человек, на конец года — 2 694 000 человек. Определите общий прирост населения за год.", "options": ["−16 000", "−19 000", "−11 000", "16 000"], "answer": 0, "explain": "Общий прирост = численность на конец − численность на начало = 2 694 000 − 2 710 000 = −16 000 человек.", "steps": ["Берём численность на конец и на начало года", "Вычитаем: 2 694 000 − 2 710 000", "Получаем: −16 000", "Отрицательный результат — убыль населения"], "numeric": true, "answerValue": "-16000", "unit": "чел."}, {"id": "dy-03", "type": "Динамика численности", "section": "dyn", "level": 2, "text": "На начало года численность населения Восточной области составляла 3 177 000 человек, на конец года — 3 212 000 человек. Определите общий прирост населения за год.", "options": ["−35 000", "32 000", "35 000", "40 000"], "answer": 2, "explain": "Общий прирост = численность на конец − численность на начало = 3 212 000 − 3 177 000 = 35 000 человек.", "steps": ["Берём численность на конец и на начало года", "Вычитаем: 3 212 000 − 3 177 000", "Получаем: 35 000", "Отрицательный результат — убыль населения"], "numeric": true, "answerValue": "35000", "unit": "чел."}, {"id": "dy-04", "type": "Динамика численности", "section": "dyn", "level": 2, "text": "На начало года численность населения Южного региона составляла 824 000 человек, на конец года — 794 000 человек. Определите общий прирост населения за год.", "options": ["−30 000", "30 000", "−25 000", "−33 000"], "answer": 0, "explain": "Общий прирост = численность на конец − численность на начало = 794 000 − 824 000 = −30 000 человек.", "steps": ["Берём численность на конец и на начало года", "Вычитаем: 794 000 − 824 000", "Получаем: −30 000", "Отрицательный результат — убыль населения"], "numeric": true, "answerValue": "-30000", "unit": "чел."}, {"id": "dy-05", "type": "Динамика численности", "section": "dyn", "level": 2, "text": "На начало года численность населения Горного района составляла 2 313 000 человек, на конец года — 2 316 000 человек. Определите общий прирост населения за год.", "options": ["8 000", "−3 000", "0", "3 000"], "answer": 3, "explain": "Общий прирост = численность на конец − численность на начало = 2 316 000 − 2 313 000 = 3 000 человек.", "steps": ["Берём численность на конец и на начало года", "Вычитаем: 2 316 000 − 2 313 000", "Получаем: 3 000", "Отрицательный результат — убыль населения"], "numeric": true, "answerValue": "3000", "unit": "чел."}, {"id": "dy-06", "type": "Динамика численности", "section": "dyn", "level": 2, "text": "На начало года численность населения Центрального района составляла 2 650 000 человек, на конец года — 2 630 000 человек. Определите общий прирост населения за год.", "options": ["−23 000", "−15 000", "−20 000", "20 000"], "answer": 2, "explain": "Общий прирост = численность на конец − численность на начало = 2 630 000 − 2 650 000 = −20 000 человек.", "steps": ["Берём численность на конец и на начало года", "Вычитаем: 2 630 000 − 2 650 000", "Получаем: −20 000", "Отрицательный результат — убыль населения"], "numeric": true, "answerValue": "-20000", "unit": "чел."}, {"id": "dy-07", "type": "Динамика численности", "section": "dyn", "level": 2, "text": "На начало года численность населения Озёрного края составляла 1 313 000 человек, на конец года — 1 307 000 человек. Определите общий прирост населения за год.", "options": ["−1 000", "−9 000", "6 000", "−6 000"], "answer": 3, "explain": "Общий прирост = численность на конец − численность на начало = 1 307 000 − 1 313 000 = −6 000 человек.", "steps": ["Берём численность на конец и на начало года", "Вычитаем: 1 307 000 − 1 313 000", "Получаем: −6 000", "Отрицательный результат — убыль населения"], "numeric": true, "answerValue": "-6000", "unit": "чел."}, {"id": "dy-08", "type": "Динамика численности", "section": "dyn", "level": 2, "text": "На начало года численность населения Приморского района составляла 3 180 000 человек, на конец года — 3 184 000 человек. Определите общий прирост населения за год.", "options": ["1 000", "9 000", "4 000", "−4 000"], "answer": 2, "explain": "Общий прирост = численность на конец − численность на начало = 3 184 000 − 3 180 000 = 4 000 человек.", "steps": ["Берём численность на конец и на начало года", "Вычитаем: 3 184 000 − 3 180 000", "Получаем: 4 000", "Отрицательный результат — убыль населения"], "numeric": true, "answerValue": "4000", "unit": "чел."}, {"id": "dy-09", "type": "Динамика численности", "section": "dyn", "level": 2, "text": "На начало года численность населения Северного региона составляла 2 486 000 человек, на конец года — 2 493 000 человек. Определите общий прирост населения за год.", "options": ["−7 000", "4 000", "7 000", "12 000"], "answer": 2, "explain": "Общий прирост = численность на конец − численность на начало = 2 493 000 − 2 486 000 = 7 000 человек.", "steps": ["Берём численность на конец и на начало года", "Вычитаем: 2 493 000 − 2 486 000", "Получаем: 7 000", "Отрицательный результат — убыль населения"], "numeric": true, "answerValue": "7000", "unit": "чел."}, {"id": "dy-10", "type": "Динамика численности", "section": "dyn", "level": 2, "text": "На начало года численность населения Западной области составляла 1 454 000 человек, на конец года — 1 425 000 человек. Определите общий прирост населения за год.", "options": ["29 000", "−24 000", "−29 000", "−32 000"], "answer": 2, "explain": "Общий прирост = численность на конец − численность на начало = 1 425 000 − 1 454 000 = −29 000 человек.", "steps": ["Берём численность на конец и на начало года", "Вычитаем: 1 425 000 − 1 454 000", "Получаем: −29 000", "Отрицательный результат — убыль населения"], "numeric": true, "answerValue": "-29000", "unit": "чел."}, {"id": "dy-11", "type": "Динамика численности", "section": "dyn", "level": 2, "text": "На начало года численность населения Восточной области составляла 1 088 000 человек, на конец года — 1 056 000 человек. Определите общий прирост населения за год.", "options": ["−32 000", "−35 000", "−27 000", "32 000"], "answer": 0, "explain": "Общий прирост = численность на конец − численность на начало = 1 056 000 − 1 088 000 = −32 000 человек.", "steps": ["Берём численность на конец и на начало года", "Вычитаем: 1 056 000 − 1 088 000", "Получаем: −32 000", "Отрицательный результат — убыль населения"], "numeric": true, "answerValue": "-32000", "unit": "чел."}, {"id": "dy-12", "type": "Динамика численности", "section": "dyn", "level": 2, "text": "На начало года численность населения Южного региона составляла 2 963 000 человек, на конец года — 2 973 000 человек. Определите общий прирост населения за год.", "options": ["10 000", "−10 000", "7 000", "15 000"], "answer": 0, "explain": "Общий прирост = численность на конец − численность на начало = 2 973 000 − 2 963 000 = 10 000 человек.", "steps": ["Берём численность на конец и на начало года", "Вычитаем: 2 973 000 − 2 963 000", "Получаем: 10 000", "Отрицательный результат — убыль населения"], "numeric": true, "answerValue": "10000", "unit": "чел."}, {"id": "dy-13", "type": "Динамика численности", "section": "dyn", "level": 2, "text": "На начало года численность населения Горного района составляла 2 913 000 человек, на конец года — 2 931 000 человек. Определите общий прирост населения за год.", "options": ["18 000", "15 000", "−18 000", "23 000"], "answer": 0, "explain": "Общий прирост = численность на конец − численность на начало = 2 931 000 − 2 913 000 = 18 000 человек.", "steps": ["Берём численность на конец и на начало года", "Вычитаем: 2 931 000 − 2 913 000", "Получаем: 18 000", "Отрицательный результат — убыль населения"], "numeric": true, "answerValue": "18000", "unit": "чел."}, {"id": "dy-14", "type": "Динамика численности", "section": "dyn", "level": 2, "text": "На начало года численность населения Центрального района составляла 1 859 000 человек, на конец года — 1 876 000 человек. Определите общий прирост населения за год.", "options": ["22 000", "17 000", "−17 000", "14 000"], "answer": 1, "explain": "Общий прирост = численность на конец − численность на начало = 1 876 000 − 1 859 000 = 17 000 человек.", "steps": ["Берём численность на конец и на начало года", "Вычитаем: 1 876 000 − 1 859 000", "Получаем: 17 000", "Отрицательный результат — убыль населения"], "numeric": true, "answerValue": "17000", "unit": "чел."}, {"id": "dy-15", "type": "Динамика численности", "section": "dyn", "level": 2, "text": "На начало года численность населения Озёрного края составляла 2 425 000 человек, на конец года — 2 478 000 человек. Определите общий прирост населения за год.", "options": ["50 000", "−53 000", "53 000", "58 000"], "answer": 2, "explain": "Общий прирост = численность на конец − численность на начало = 2 478 000 − 2 425 000 = 53 000 человек.", "steps": ["Берём численность на конец и на начало года", "Вычитаем: 2 478 000 − 2 425 000", "Получаем: 53 000", "Отрицательный результат — убыль населения"], "numeric": true, "answerValue": "53000", "unit": "чел."}];
+const SECTIONS = [{"key": "ep", "title": "Естественный прирост", "short": "Рождаемость, смертность, воспроизводство", "theory": "\n<p><b>Естественный прирост<\/b> — превышение числа родившихся над числом умерших за год. Если умерших больше, говорят о <b>естественной убыли<\/b>, а показатель записывают с минусом. Именно этот знак чаще всего теряют на экзамене.<\/p>\n<div class=\"formula\">ЕП = Р − С<br><span class=\"fnote\">Р — родившиеся, С — умершие; результат в человеках или в промилле<\/span><\/div>\n<p>Показатель можно считать в абсолютных величинах (человеках) и в <b>промилле<\/b> (‰) — на каждую тысячу жителей. Промилле нужны, чтобы сравнивать регионы с разной численностью населения.<\/p>\n<div class=\"scheme\">\n  <div class=\"box\"><span>Родившиеся<\/span><b>+<\/b><\/div>\n  <div class=\"arrow\">−<\/div>\n  <div class=\"box\"><span>Умершие<\/span><b>−<\/b><\/div>\n  <div class=\"arrow\">=<\/div>\n  <div class=\"box res\"><span>Естественный прирост<\/span><b>ЕП<\/b><\/div>\n<\/div>\n<p class=\"cap\">Схема 1. Как получается естественный прирост<\/p>\n<p>Диаграмма показывает типичную ситуацию: смертность выше рождаемости, значит прирост отрицательный.<\/p>\n<div class=\"chart\"><svg viewBox=\"0 0 600 190\" role=\"img\" aria-label=\"Столбчатая диаграмма\"><rect x=\"75.0\" y=\"51.5\" width=\"150.0\" height=\"108.5\" fill=\"#4b7f5f\" opacity=\"0.85\" rx=\"3\"/><text x=\"150.0\" y=\"46.5\" text-anchor=\"middle\" font-size=\"11\" fill=\"#24302a\">12.4<\/text><text x=\"150.0\" y=\"178\" text-anchor=\"middle\" font-size=\"10\" fill=\"#6b7266\">родились, тыс.<\/text><rect x=\"375.0\" y=\"36.6\" width=\"150.0\" height=\"123.4\" fill=\"#4b7f5f\" opacity=\"0.85\" rx=\"3\"/><text x=\"450.0\" y=\"31.6\" text-anchor=\"middle\" font-size=\"11\" fill=\"#24302a\">14.1<\/text><text x=\"450.0\" y=\"178\" text-anchor=\"middle\" font-size=\"10\" fill=\"#6b7266\">умерли, тыс.<\/text><\/svg><\/div>\n<p class=\"cap\">Рисунок 1. Рождаемость и смертность условного региона, тыс. человек<\/p>\n<div class=\"example\"><b>Разбор.<\/b> Родилось 12 400, умерло 14 100. ЕП = 12 400 − 14 100 = −1 700. Ответ: убыль 1 700 человек.<br>\n<b>Проверка:<\/b> умерло больше — значит минус обязателен.<\/div>\n<p class=\"warn\"><b>Типичная ошибка:<\/b> сложить показатели вместо вычитания. Сумма 26 500 — это не прирост, а общее число демографических событий.<\/p>\n"}, {"key": "mp", "title": "Миграционный прирост", "short": "Прибывшие, выбывшие, сальдо миграции", "theory": "\n<p><b>Миграция<\/b> — перемещение людей через границы территорий. Различают внешнюю (между странами) и внутреннюю (внутри страны) миграцию. Для экзамена важна разница между числом прибывших и выбывших.<\/p>\n<div class=\"formula\">МП = П − В<br><span class=\"fnote\">П — прибывшие, В — выбывшие; результат называют сальдо миграции<\/span><\/div>\n<p>Если прибывших больше, миграционный прирост положительный, если меньше — <b>миграционная убыль<\/b> (отток). Сальдо не показывает, сколько людей переехало всего: 10 000 прибывших и 10 000 выбывших дают ноль, хотя миграционная активность высокая.<\/p>\n<div class=\"scheme\">\n  <div class=\"box\"><span>Прибывшие<\/span><b>П<\/b><\/div>\n  <div class=\"arrow\">−<\/div>\n  <div class=\"box\"><span>Выбывшие<\/span><b>В<\/b><\/div>\n  <div class=\"arrow\">=<\/div>\n  <div class=\"box res\"><span>Сальдо миграции<\/span><b>МП<\/b><\/div>\n<\/div>\n<p class=\"cap\">Схема 2. Миграционный прирост<\/p>\n<div class=\"example\"><b>Разбор.<\/b> Прибыло 8 600, выбыло 9 400. МП = 8 600 − 9 400 = −800. Ответ: миграционная убыль 800 человек.<\/div>\n<p class=\"warn\"><b>Типичная ошибка:<\/b> перепутать миграционный прирост с естественным. Подсказка: в условии есть слова «прибыло», «выбыло», «переехало» — это миграция.<\/p>\n"}, {"key": "op", "title": "Общий прирост населения", "short": "Естественный плюс миграционный", "theory": "\n<p>Численность населения меняется под действием двух процессов: естественного движения (рождения и смерти) и механического (переезды). Их сумма даёт <b>общий прирост<\/b>.<\/p>\n<div class=\"formula\">ОП = ЕП + МП<br><span class=\"fnote\">каждое слагаемое берётся со своим знаком<\/span><\/div>\n<div class=\"scheme\">\n  <div class=\"box\"><span>Естественный прирост<\/span><b>ЕП<\/b><\/div>\n  <div class=\"arrow\">+<\/div>\n  <div class=\"box\"><span>Миграционный прирост<\/span><b>МП<\/b><\/div>\n  <div class=\"arrow\">=<\/div>\n  <div class=\"box res\"><span>Общий прирост<\/span><b>ОП<\/b><\/div>\n<\/div>\n<p class=\"cap\">Схема 3. Общий прирост населения<\/p>\n<p>Знаки решают всё. Естественная убыль 2 450 и миграционная убыль 350 дают общую убыль 2 800, а не 2 100: минус на минус в сумме не превращается в плюс.<\/p>\n<div class=\"example\"><b>Разбор.<\/b> ЕП = 2 400, МП = −900. ОП = 2 400 + (−900) = 1 500. Ответ: прирост 1 500 человек.<\/div>\n<p class=\"warn\"><b>Типичная ошибка:<\/b> вычесть миграционный прирост вместо сложения. Проверка: если оба показателя отрицательны, результат обязан быть отрицательным.<\/p>\n"}, {"key": "dn", "title": "Размещение и плотность населения", "short": "Численность, площадь, чел./км²", "theory": "\n<p><b>Плотность населения<\/b> показывает, сколько человек в среднем приходится на квадратный километр. Это один из ключевых показателей размещения населения: в России средняя плотность около 8,5 чел./км², но различия между регионами огромны.<\/p>\n<div class=\"formula\">Плотность = Численность : Площадь<br><span class=\"fnote\">результат в чел./км², округляется до целого<\/span><\/div>\n<p>Главная ловушка — единицы измерения. Площадь в заданиях часто дают в <b>тысячах<\/b> квадратных километров: 47 тыс. км² — это 47 000 км², а не 47.<\/p>\n<div class=\"scheme\">\n  <div class=\"box\"><span>Численность, чел.<\/span><b>1 268 000<\/b><\/div>\n  <div class=\"arrow\">:<\/div>\n  <div class=\"box\"><span>Площадь, км²<\/span><b>47 000<\/b><\/div>\n  <div class=\"arrow\">=<\/div>\n  <div class=\"box res\"><span>Плотность<\/span><b>27<\/b><\/div>\n<\/div>\n<p class=\"cap\">Схема 4. Расчёт плотности населения<\/p>\n<div class=\"example\"><b>Разбор.<\/b> 1 268 000 : 47 000 ≈ 26,98 → 27 чел./км².<br>\n<b>Проверка:<\/b> 47 000 × 27 ≈ 1 269 000 — близко к исходной численности.<\/div>\n<p class=\"warn\"><b>Типичная ошибка:<\/b> разделить на 47 вместо 47 000 и получить 27 000 чел./км² — величина, невозможная для региона.<\/p>\n"}, {"key": "ur", "title": "Урбанизация и городское население", "short": "Доля городских жителей, города", "theory": "\n<p><b>Урбанизация<\/b> — рост доли городского населения и распространение городского образа жизни. Уровень урбанизации измеряется долей горожан в общей численности населения.<\/p>\n<div class=\"formula\">Доля = (Городское население : Всё население) × 100 %<br><span class=\"fnote\">результат в процентах, а не в долях<\/span><\/div>\n<p>В России доля городского населения около трёх четвертей, но по регионам она сильно различается: в густо заселённых областях с крупными агломерациями выше, в северных и горных районах ниже.<\/p>\n<div class=\"chart\"><svg viewBox=\"0 0 600 190\" role=\"img\" aria-label=\"Столбчатая диаграмма\"><rect x=\"18.8\" y=\"62.0\" width=\"37.5\" height=\"98.0\" fill=\"#4b7f5f\" opacity=\"0.85\" rx=\"3\"/><text x=\"37.5\" y=\"57.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#24302a\">70<\/text><text x=\"37.5\" y=\"178\" text-anchor=\"middle\" font-size=\"10\" fill=\"#6b7266\">Сев.<\/text><rect x=\"93.8\" y=\"55.0\" width=\"37.5\" height=\"105.0\" fill=\"#4b7f5f\" opacity=\"0.85\" rx=\"3\"/><text x=\"112.5\" y=\"50.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#24302a\">75<\/text><text x=\"112.5\" y=\"178\" text-anchor=\"middle\" font-size=\"10\" fill=\"#6b7266\">Зап.<\/text><rect x=\"168.8\" y=\"87.2\" width=\"37.5\" height=\"72.8\" fill=\"#4b7f5f\" opacity=\"0.85\" rx=\"3\"/><text x=\"187.5\" y=\"82.2\" text-anchor=\"middle\" font-size=\"11\" fill=\"#24302a\">52<\/text><text x=\"187.5\" y=\"178\" text-anchor=\"middle\" font-size=\"10\" fill=\"#6b7266\">Вост.<\/text><rect x=\"243.8\" y=\"73.2\" width=\"37.5\" height=\"86.8\" fill=\"#4b7f5f\" opacity=\"0.85\" rx=\"3\"/><text x=\"262.5\" y=\"68.2\" text-anchor=\"middle\" font-size=\"11\" fill=\"#24302a\">62<\/text><text x=\"262.5\" y=\"178\" text-anchor=\"middle\" font-size=\"10\" fill=\"#6b7266\">Южн.<\/text><rect x=\"318.8\" y=\"62.0\" width=\"37.5\" height=\"98.0\" fill=\"#4b7f5f\" opacity=\"0.85\" rx=\"3\"/><text x=\"337.5\" y=\"57.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#24302a\">70<\/text><text x=\"337.5\" y=\"178\" text-anchor=\"middle\" font-size=\"10\" fill=\"#6b7266\">Горн.<\/text><rect x=\"393.8\" y=\"69.0\" width=\"37.5\" height=\"91.0\" fill=\"#4b7f5f\" opacity=\"0.85\" rx=\"3\"/><text x=\"412.5\" y=\"64.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#24302a\">65<\/text><text x=\"412.5\" y=\"178\" text-anchor=\"middle\" font-size=\"10\" fill=\"#6b7266\">Центр.<\/text><rect x=\"468.8\" y=\"76.0\" width=\"37.5\" height=\"84.0\" fill=\"#4b7f5f\" opacity=\"0.85\" rx=\"3\"/><text x=\"487.5\" y=\"71.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#24302a\">60<\/text><text x=\"487.5\" y=\"178\" text-anchor=\"middle\" font-size=\"10\" fill=\"#6b7266\">Озёрн.<\/text><rect x=\"543.8\" y=\"59.2\" width=\"37.5\" height=\"100.8\" fill=\"#4b7f5f\" opacity=\"0.85\" rx=\"3\"/><text x=\"562.5\" y=\"54.2\" text-anchor=\"middle\" font-size=\"11\" fill=\"#24302a\">72<\/text><text x=\"562.5\" y=\"178\" text-anchor=\"middle\" font-size=\"10\" fill=\"#6b7266\">Прим.<\/text><\/svg><\/div>\n<p class=\"cap\">Рисунок 2. Доля городского населения по учебным регионам, %<\/p>\n<div class=\"example\"><b>Разбор.<\/b> 1 036 000 из 1 480 000. 1 036 000 : 1 480 000 = 0,7; 0,7 × 100 = 70 %.<\/div>\n<p class=\"warn\"><b>Типичная ошибка:<\/b> забыть умножить на 100 и записать «0,7 %». Доля в процентах всегда больше единицы, если горожан заметная часть.<\/p>\n"}, {"key": "cp", "title": "Сравнение регионов и половозрастная структура", "short": "Промилле, пирамида, демографическая политика", "theory": "\n<p>На экзамене часто нужно сравнить территории по показателю, выраженному в <b>промилле<\/b>. Промилле (‰) — тысячная доля, то есть прирост на каждую тысячу жителей. Сравнивать нужно числа с учётом знака: −0,4 больше, чем −5,2, потому что убыль там меньше.<\/p>\n<p>Второй важный объект — <b>половозрастная пирамида<\/b>: по вертикали возрастные группы, по горизонтали численность мужчин и женщин. Широкое основание говорит о высокой рождаемости, узкое — о её снижении; провалы соответствуют войнам и демографическим кризисам.<\/p>\n<div class=\"chart\"><svg viewBox=\"0 0 560 196\" role=\"img\" aria-label=\"Половозрастная пирамида\"><text x=\"120\" y=\"184\" font-size=\"11\" fill=\"#6b7266\">мужчины, млн<\/text><text x=\"360\" y=\"184\" font-size=\"11\" fill=\"#6b7266\">женщины, млн<\/text><line x1=\"300\" y1=\"6\" x2=\"300\" y2=\"170\" stroke=\"#d9d2c2\" stroke-width=\"1\"/><text x=\"94\" y=\"27\" text-anchor=\"end\" font-size=\"12\" fill=\"#6b7266\">75+<\/text><rect x=\"274\" y=\"14\" width=\"26\" height=\"17\" fill=\"#2f6b4f\" rx=\"2\"/><rect x=\"302\" y=\"14\" width=\"52\" height=\"17\" fill=\"#a8c3a6\" rx=\"2\"/><text x=\"269\" y=\"27\" text-anchor=\"end\" font-size=\"11\" fill=\"#24302a\">2<\/text><text x=\"358\" y=\"27\" font-size=\"11\" fill=\"#24302a\">4<\/text><text x=\"94\" y=\"53\" text-anchor=\"end\" font-size=\"12\" fill=\"#6b7266\">60–74<\/text><rect x=\"222\" y=\"40\" width=\"78\" height=\"17\" fill=\"#2f6b4f\" rx=\"2\"/><rect x=\"302\" y=\"40\" width=\"104\" height=\"17\" fill=\"#a8c3a6\" rx=\"2\"/><text x=\"217\" y=\"53\" text-anchor=\"end\" font-size=\"11\" fill=\"#24302a\">6<\/text><text x=\"410\" y=\"53\" font-size=\"11\" fill=\"#24302a\">8<\/text><text x=\"94\" y=\"79\" text-anchor=\"end\" font-size=\"12\" fill=\"#6b7266\">45–59<\/text><rect x=\"183\" y=\"66\" width=\"117\" height=\"17\" fill=\"#2f6b4f\" rx=\"2\"/><rect x=\"302\" y=\"66\" width=\"130\" height=\"17\" fill=\"#a8c3a6\" rx=\"2\"/><text x=\"178\" y=\"79\" text-anchor=\"end\" font-size=\"11\" fill=\"#24302a\">9<\/text><text x=\"436\" y=\"79\" font-size=\"11\" fill=\"#24302a\">10<\/text><text x=\"94\" y=\"105\" text-anchor=\"end\" font-size=\"12\" fill=\"#6b7266\">30–44<\/text><rect x=\"157\" y=\"92\" width=\"143\" height=\"17\" fill=\"#2f6b4f\" rx=\"2\"/><rect x=\"302\" y=\"92\" width=\"143\" height=\"17\" fill=\"#a8c3a6\" rx=\"2\"/><text x=\"152\" y=\"105\" text-anchor=\"end\" font-size=\"11\" fill=\"#24302a\">11<\/text><text x=\"449\" y=\"105\" font-size=\"11\" fill=\"#24302a\">11<\/text><text x=\"94\" y=\"131\" text-anchor=\"end\" font-size=\"12\" fill=\"#6b7266\">15–29<\/text><rect x=\"144\" y=\"118\" width=\"156\" height=\"17\" fill=\"#2f6b4f\" rx=\"2\"/><rect x=\"302\" y=\"118\" width=\"156\" height=\"17\" fill=\"#a8c3a6\" rx=\"2\"/><text x=\"139\" y=\"131\" text-anchor=\"end\" font-size=\"11\" fill=\"#24302a\">12<\/text><text x=\"462\" y=\"131\" font-size=\"11\" fill=\"#24302a\">12<\/text><text x=\"94\" y=\"157\" text-anchor=\"end\" font-size=\"12\" fill=\"#6b7266\">0–14<\/text><rect x=\"131\" y=\"144\" width=\"169\" height=\"17\" fill=\"#2f6b4f\" rx=\"2\"/><rect x=\"302\" y=\"144\" width=\"156\" height=\"17\" fill=\"#a8c3a6\" rx=\"2\"/><text x=\"126\" y=\"157\" text-anchor=\"end\" font-size=\"11\" fill=\"#24302a\">13<\/text><text x=\"462\" y=\"157\" font-size=\"11\" fill=\"#24302a\">12<\/text><\/svg><\/div>\n<p class=\"cap\">Рисунок 3. Половозрастная пирамида условной страны<\/p>\n<div class=\"example\"><b>Разбор сравнения.<\/b> Значения −5,2 ‰, −1,6 ‰, −0,4 ‰. Наибольший прирост — там, где убыль минимальна: −0,4 ‰.<\/div>\n<div class=\"example\"><b>Разбор пирамиды.<\/b> Если в группе 60+ — 12 млн человек при населении 100 млн, доля пожилых: 12 : 100 × 100 = 12 %. Широкая вершина пирамиды означает старение населения.<\/div>\n<p class=\"warn\"><b>Типичная ошибка:<\/b> выбирать наибольшее по модулю значение. Для отрицательных чисел «больше» означает «ближе к нулю».<\/p>\n"}, {"key": "pyr", "title": "Половозрастная структура", "short": "Доли возрастных групп, старение", "theory": "\n<p><b>Половозрастная структура<\/b> — распределение населения по возрасту и полу. Её изображают пирамидой: по вертикали возрастные группы, по горизонтали численность мужчин и женщин.<\/p>\n<div class=\"formula\">Доля группы = (Численность группы : Всё население) × 100 %<br><span class=\"fnote\">результат в процентах<\/span><\/div>\n<p>Форма пирамиды говорит о многом: широкое основание — высокая рождаемость, узкое — её снижение; провалы соответствуют войнам и кризисам; широкая вершина — старение населения.<\/p>\n<div class=\"chart\"><svg viewBox=\"0 0 560 196\" role=\"img\" aria-label=\"Половозрастная пирамида\"><text x=\"120\" y=\"184\" font-size=\"11\" fill=\"#6b7266\">мужчины, млн<\/text><text x=\"360\" y=\"184\" font-size=\"11\" fill=\"#6b7266\">женщины, млн<\/text><line x1=\"300\" y1=\"6\" x2=\"300\" y2=\"170\" stroke=\"#d9d2c2\" stroke-width=\"1\"/><text x=\"94\" y=\"27\" text-anchor=\"end\" font-size=\"12\" fill=\"#6b7266\">75+<\/text><rect x=\"274\" y=\"14\" width=\"26\" height=\"17\" fill=\"#2f6b4f\" rx=\"2\"/><rect x=\"302\" y=\"14\" width=\"52\" height=\"17\" fill=\"#a8c3a6\" rx=\"2\"/><text x=\"269\" y=\"27\" text-anchor=\"end\" font-size=\"11\" fill=\"#24302a\">2<\/text><text x=\"358\" y=\"27\" font-size=\"11\" fill=\"#24302a\">4<\/text><text x=\"94\" y=\"53\" text-anchor=\"end\" font-size=\"12\" fill=\"#6b7266\">60–74<\/text><rect x=\"222\" y=\"40\" width=\"78\" height=\"17\" fill=\"#2f6b4f\" rx=\"2\"/><rect x=\"302\" y=\"40\" width=\"104\" height=\"17\" fill=\"#a8c3a6\" rx=\"2\"/><text x=\"217\" y=\"53\" text-anchor=\"end\" font-size=\"11\" fill=\"#24302a\">6<\/text><text x=\"410\" y=\"53\" font-size=\"11\" fill=\"#24302a\">8<\/text><text x=\"94\" y=\"79\" text-anchor=\"end\" font-size=\"12\" fill=\"#6b7266\">45–59<\/text><rect x=\"183\" y=\"66\" width=\"117\" height=\"17\" fill=\"#2f6b4f\" rx=\"2\"/><rect x=\"302\" y=\"66\" width=\"130\" height=\"17\" fill=\"#a8c3a6\" rx=\"2\"/><text x=\"178\" y=\"79\" text-anchor=\"end\" font-size=\"11\" fill=\"#24302a\">9<\/text><text x=\"436\" y=\"79\" font-size=\"11\" fill=\"#24302a\">10<\/text><text x=\"94\" y=\"105\" text-anchor=\"end\" font-size=\"12\" fill=\"#6b7266\">30–44<\/text><rect x=\"157\" y=\"92\" width=\"143\" height=\"17\" fill=\"#2f6b4f\" rx=\"2\"/><rect x=\"302\" y=\"92\" width=\"143\" height=\"17\" fill=\"#a8c3a6\" rx=\"2\"/><text x=\"152\" y=\"105\" text-anchor=\"end\" font-size=\"11\" fill=\"#24302a\">11<\/text><text x=\"449\" y=\"105\" font-size=\"11\" fill=\"#24302a\">11<\/text><text x=\"94\" y=\"131\" text-anchor=\"end\" font-size=\"12\" fill=\"#6b7266\">15–29<\/text><rect x=\"144\" y=\"118\" width=\"156\" height=\"17\" fill=\"#2f6b4f\" rx=\"2\"/><rect x=\"302\" y=\"118\" width=\"156\" height=\"17\" fill=\"#a8c3a6\" rx=\"2\"/><text x=\"139\" y=\"131\" text-anchor=\"end\" font-size=\"11\" fill=\"#24302a\">12<\/text><text x=\"462\" y=\"131\" font-size=\"11\" fill=\"#24302a\">12<\/text><text x=\"94\" y=\"157\" text-anchor=\"end\" font-size=\"12\" fill=\"#6b7266\">0–14<\/text><rect x=\"131\" y=\"144\" width=\"169\" height=\"17\" fill=\"#2f6b4f\" rx=\"2\"/><rect x=\"302\" y=\"144\" width=\"156\" height=\"17\" fill=\"#a8c3a6\" rx=\"2\"/><text x=\"126\" y=\"157\" text-anchor=\"end\" font-size=\"11\" fill=\"#24302a\">13<\/text><text x=\"462\" y=\"157\" font-size=\"11\" fill=\"#24302a\">12<\/text><\/svg><\/div>\n<p class=\"cap\">Рисунок. Половозрастная пирамида условной страны<\/p>\n<div class=\"example\"><b>Разбор.<\/b> Население 100 млн, пожилых 12 млн. Доля: 12 : 100 × 100 = 12 %.<\/div>\n<p class=\"warn\"><b>Типичная ошибка:<\/b> делить всё население на группу. Доля всегда меньше 100 %.<\/p>\n"}, {"key": "dyn", "title": "Динамика численности", "short": "Рост, убыль, темп прироста", "theory": "\n<p>Численность населения меняется от года к году. Разница между значениями на конец и начало года — это <b>общий прирост<\/b>; он складывается из естественного и миграционного.<\/p>\n<div class=\"formula\">ОП = Численность на конец − Численность на начало<br><span class=\"fnote\">то же, что ЕП + МП<\/span><\/div>\n<p>Если нужно сравнить территории, считают <b>темп прироста<\/b> — отношение прироста к исходной численности в процентах.<\/p>\n<div class=\"formula\">Темп прироста = (Конец − Начало) : Начало × 100 %<\/div>\n<div class=\"example\"><b>Разбор.<\/b> Было 1 200 000, стало 1 236 000. Прирост: 36 000 человек. Темп: 36 000 : 1 200 000 × 100 = 3 %.<\/div>\n<p class=\"warn\"><b>Типичная ошибка:<\/b> делить на конечную численность. Базой всегда служит начальное значение.<\/p>\n"}];
+const LETTERS = ["А","Б","В","Г"];
+const K = {used:"ege2-used", wrong:"ege2-wrong", stats:"ege2-stats", theme:"ege2-theme", font:"ege2-font",
+           input:"ege2-input", bg:"ege2-bg", card:"ege2-card"};
+const $ = id => document.getElementById(id);
+
+function get(k,d){try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v);}catch(e){return d;}}
+function set(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function norm(s){return String(s).toLowerCase().replace(/[\s\u00a0\u202f]/g,"").replace(/[−–—]/g,"-").replace(",",".").replace("%","");}
+function parseNum(v){
+  let s=String(v).trim().toLowerCase();
+  if(!s)return NaN;
+  s=s.replace(/[\s\u00a0\u202f]/g,"").replace(/[−–—]/g,"-").replace(/,/g,".").replace(/%/g,"");
+  s=s.replace(/(тыс\.?|тысяч[а-я]*|чел\.?|человек[а-я]*|км2|км²|промилле|‰)$/,"");
+  const m=s.match(/-?\d+(?:\.\d+)?/);
+  return m?parseFloat(m[0]):NaN;
+}
+function numOk(val,right){
+  const x=parseNum(val);const y=Number(right);
+  if(isNaN(x)||isNaN(y))return false;
+  return Math.abs(x-y)<0.001;
+}
+function sectionOf(key){return SECTIONS.find(s=>s.key===key);}
+function titleOf(key){const s=sectionOf(key);return s?s.title:key;}
+
+/* ---------- тема, цвета и шрифт ---------- */
+const PRESETS=[
+  ["Тёплая","#f4f0e6","#fffdf4"],
+  ["Белая","#ffffff","#ffffff"],
+  ["Сепия","#ede4d3","#fbf6ea"],
+  ["Лесная","#dfe8dc","#f3f7ef"],
+  ["Небесная","#e5edf4","#f7fafd"],
+  ["Ночная","#1a201b","#222a23"],
+  ["Графит","#202225","#2a2d31"]
+];
+function hexToRgb(h){h=String(h).replace("#","");if(h.length===3)h=h.split("").map(c=>c+c).join("");const n=parseInt(h,16)||0;return [(n>>16)&255,(n>>8)&255,n&255];}
+function rgbToHex(r,g,b){return "#"+[r,g,b].map(x=>Math.max(0,Math.min(255,Math.round(x))).toString(16).padStart(2,"0")).join("");}
+function mixHex(a,b,t){const A=hexToRgb(a),B=hexToRgb(b);return rgbToHex(A[0]+(B[0]-A[0])*t,A[1]+(B[1]-A[1])*t,A[2]+(B[2]-A[2])*t);}
+function lum(h){const c=hexToRgb(h).map(v=>{v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});return 0.2126*c[0]+0.7152*c[1]+0.0722*c[2];}
+function palette(base){
+  const dark=lum(base)<0.4;
+  const toward=dark?"#ffffff":"#12170f";
+  return {
+    surface:base,
+    ink:mixHex(base,toward,0.9),
+    muted:mixHex(base,toward,0.58),
+    line:mixHex(base,toward,0.18),
+    s2:mixHex(base,dark?"#ffffff":"#000000",dark?0.035:0.02),
+    s3:mixHex(base,dark?"#ffffff":"#000000",dark?0.06:0.035)
+  };
+}
+function defaultPair(mode){return mode==="dark"?["#1a201b","#222a23"]:["#f4f0e6","#fffdf4"];}
+function syncColorUI(bg,card){
+  if($("bgColor"))$("bgColor").value=bg;
+  if($("cardColor"))$("cardColor").value=card;
+  document.querySelectorAll(".swatch").forEach(b=>{
+    const on=b.dataset.bg.toLowerCase()===bg.toLowerCase()&&b.dataset.card.toLowerCase()===card.toLowerCase();
+    b.setAttribute("aria-pressed",on?"true":"false");
+  });
+}
+function applyLook(){
+  const bgSet=get(K.bg,null),cardSet=get(K.card,null);
+  const mode=bgSet?(lum(bgSet)<0.4?"dark":"light"):get(K.theme,"light");
+  document.documentElement.dataset.theme=mode;
+  document.documentElement.classList.toggle("custom-look",!!(bgSet||cardSet));
+  const pair=defaultPair(mode);
+  const bg=bgSet||pair[0],card=cardSet||pair[1];
+  const p=palette(bg),c=palette(card);
+  const cardDark=lum(card)<0.4;
+  const acc=cardDark?"#8fc0a3":"#2f6b4f";
+  const accSoft=mixHex(card,acc,0.16);
+  const btnInk=cardDark?"#16201a":"#ffffff";
+  const root=document.documentElement.style;
+  root.setProperty("--bg",p.surface);
+  root.setProperty("--ink",p.ink);
+  root.setProperty("--muted",p.muted);
+  root.setProperty("--line",p.line);
+  root.setProperty("--surface",c.surface);
+  root.setProperty("--surface2",c.s2);
+  root.setProperty("--surface3",c.s3);
+  $("lookVars").textContent=".card,.sec,header{--ink:"+c.ink+";--muted:"+c.muted+";--line:"+c.line+
+    ";--surface2:"+c.s2+";--surface3:"+c.s3+";--accent:"+acc+";--accent-soft:"+accSoft+";color:"+c.ink+"}"+
+    "html .card .btn:not(.ghost),html .sec .btn:not(.ghost),html header .btn:not(.ghost){color:"+btnInk+"}";
+  $("themeBtn").textContent=mode==="dark"?"Сделать светлой":"Сделать тёмной";
+  $("themeBtn").setAttribute("aria-pressed",String(mode==="dark"));
+  syncColorUI(bg,card);
+}
+function applyFont(f){
+  document.documentElement.dataset.font=f;
+  const names={s:"Мелкий",m:"Обычный",l:"Крупный"};
+  if($("fontState"))$("fontState").textContent=names[f]||names.m;
+}
+function buildSwatches(){
+  $("swatches").innerHTML=PRESETS.map(([n,b,c])=>
+    '<button class="swatch" type="button" title="'+n+'" aria-label="'+n+'" data-bg="'+b+'" data-card="'+c+'"'+
+    ' style="background:linear-gradient(135deg,'+b+' 50%,'+c+' 50%)"></button>').join("");
+  $("swatches").querySelectorAll(".swatch").forEach(b=>b.onclick=()=>{
+    set(K.bg,b.dataset.bg);set(K.card,b.dataset.card);applyLook();
+  });
+}
+buildSwatches();
+applyLook();
+applyFont(get(K.font,"m"));
+$("themeBtn").onclick=()=>{
+  const t=document.documentElement.dataset.theme==="dark"?"light":"dark";
+  set(K.theme,t);set(K.bg,null);set(K.card,null);applyLook();
+};
+function closeSettings(){
+  const p=$("settingsPanel");
+  if(!p||p.hidden)return;
+  p.hidden=true;
+  $("settingsBtn").setAttribute("aria-expanded","false");
+}
+$("settingsBtn").onclick=()=>{
+  const p=$("settingsPanel"),open=p.hidden;
+  p.hidden=!open;
+  $("settingsBtn").setAttribute("aria-expanded",String(open));
+};
+$("settingsClose").onclick=()=>{closeSettings();$("settingsBtn").focus();};
+$("settingsDone").onclick=()=>{closeSettings();$("settingsBtn").focus();};
+$("settingsPanel").querySelectorAll("a").forEach(a=>a.addEventListener("click",closeSettings));
+$("bgColor").oninput=e=>{set(K.bg,e.target.value);applyLook();};
+$("cardColor").oninput=e=>{set(K.card,e.target.value);applyLook();};
+$("colorReset").onclick=()=>{set(K.bg,null);set(K.card,null);applyLook();};
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape"){closeSettings();}
+});
+document.addEventListener("click",e=>{
+  const p=$("settingsPanel"),b=$("settingsBtn");
+  if(p&&!p.hidden&&!p.contains(e.target)&&!b.contains(e.target))closeSettings();
+});
+$("fontPlus").onclick=()=>{const o=["s","m","l"];const i=o.indexOf(document.documentElement.dataset.font);const f=o[Math.min(i+1,2)];applyFont(f);set(K.font,f);};
+$("fontMinus").onclick=()=>{const o=["s","m","l"];const i=o.indexOf(document.documentElement.dataset.font);const f=o[Math.max(i-1,0)];applyFont(f);set(K.font,f);};
+$("printBtn").onclick=()=>window.print();
+$("cnt").textContent=TASKS.length;
+$("resetBtn").onclick=()=>{
+  if(!confirm("Сбросить прогресс: статистику, список ошибок и пройденные задания?"))return;
+  set(K.stats,{});set(K.wrong,[]);set(K.used,[]);
+  const h=location.hash.replace(/^#\/?/,"");
+  if(h==="")renderHome();else if(h==="mistakes")renderMistakes();else route();
+  $("resetBtn").textContent="Готово";
+  setTimeout(()=>{$("resetBtn").textContent="Сбросить прогресс";},1500);
+};
+
+/* ---------- навигация ---------- */
+function nav(active){
+  const items=[["","Главная"],["theory","Теория"],["tasks","Задания"],["trainer","Тренажёр"],
+               ["exam","Экзамен"],["mistakes","Ошибки"],["calc","Калькулятор"],
+               ["teacher","Учителю"],["sources","Источники"]];
+  $("nav").innerHTML=items.map(([h,t])=>'<a href="#/'+h+'"'+(active===h?' class="on" aria-current="page"':'')+'>'+t+'</a>').join("");
+}
+
+/* ---------- статистика ---------- */
+function getStats(){return get(K.stats,{});}
+function bump(sec,ok){
+  const st=getStats();st[sec]=st[sec]||{asked:0,ok:0};st[sec].asked++;if(ok)st[sec].ok++;set(K.stats,st);
+}
+function markWrong(id,bad){
+  let w=get(K.wrong,[]);
+  if(bad){if(w.indexOf(id)<0)w.push(id);}
+  else{w=w.filter(x=>x!==id);}
+  set(K.wrong,w);
+}
+
+/* ---------- главная ---------- */
+function renderHome(){
+  nav("");
+  const st=getStats();
+  const asked=Object.values(st).reduce((a,b)=>a+b.asked,0);
+  const ok=Object.values(st).reduce((a,b)=>a+b.ok,0);
+  let h='<div class="card"><h1>Демография в заданиях ЕГЭ по географии</h1>';
+  h+='<p class="sub">Теория по разделам, схемы и диаграммы, задачи с разбором, режим экзамена</p>';
+  h+='<p>Раздел «Население» встречается в ЕГЭ регулярно, но в школьном курсе разобран фрагментарно: формулы даются, а практики почти нет. Здесь каждый тип задания разобран отдельно — с теорией, схемой расчёта, пошаговым решением и тренировкой.</p>';
+  h+='<div class="row"><a class="btn" href="#/exam">Режим экзамена</a><a class="btn ghost" href="#/trainer">Тренажёр</a><a class="btn ghost" href="#/theory">Теория</a></div>';
+  if(asked){h+='<p class="note">Всего решено '+asked+' заданий, верно '+ok+' ('+Math.round(ok/asked*100)+'%). Прогресс по разделам — ниже.</p>';}
+  h+='</div>';
+
+  if(asked){
+    h+='<div class="card"><h2>Ваш прогресс</h2>';
+    SECTIONS.forEach(s=>{
+      const d=st[s.key];if(!d||!d.asked)return;
+      const p=Math.round(d.ok/d.asked*100);
+      h+='<div class="note">'+esc(s.title)+': '+d.ok+' из '+d.asked+' ('+p+'%)</div><div class="bar"><i style="width:'+p+'%"></i></div>';
+    });
+    h+='</div>';
+  }
+
+  h+='<h2>Теория по разделам</h2><div class="grid">';
+  SECTIONS.forEach(s=>{h+='<a class="sec" href="#/s/'+s.key+'"><b>'+esc(s.title)+'</b><span>'+esc(s.short)+'</span><i>Теория и задания →</i></a>';});
+  h+='</div>';
+
+  h+='<h2>Разделы заданий</h2><div class="grid">';
+  SECTIONS.forEach(s=>{
+    const n=TASKS.filter(t=>t.section===s.key).length;
+    h+='<a class="sec" href="#/t/'+s.key+'"><b>Задания: '+esc(s.title)+'</b><span>'+n+' заданий с решением</span><i>Открыть практику →</i></a>';
+  });
+  h+='</div>';
+
+  $("app").innerHTML=h;
+}
+
+/* ---------- теория ---------- */
+function renderTheoryIndex(){
+  nav("theory");
+  let h='<div class="card"><h1>Теория по разделам</h1><p class="sub">Формулы, схемы, диаграммы и разбор ошибок</p><div class="grid">';
+  SECTIONS.forEach(s=>{h+='<a class="sec" href="#/s/'+s.key+'"><b>'+esc(s.title)+'</b><span>'+esc(s.short)+'</span><i>Открыть →</i></a>';});
+  h+='</div></div>';
+  $("app").innerHTML=h;
+}
+
+function renderSection(key){
+  const s=sectionOf(key);if(!s){location.hash="#/theory";return;}
+  nav("theory");
+  let h='<div class="card"><div class="crumbs"><a href="#/">Главная</a> · <a href="#/theory">Теория</a></div>';
+  h+='<h1>'+esc(s.title)+'</h1><p class="sub">'+esc(s.short)+'</p><h2>Теория</h2>'+s.theory;
+  if(key==="dn")h+=mapBlock();
+  if(key==="ep"||key==="dn"||key==="ur")h+=calcBlock();
+  h+='<h2>Задания раздела</h2><p class="sub">Отвечайте по одному: после ответа появится решение.</p>'+
+     '<label class="note"><input type="checkbox" id="inputMode" '+(get(K.input,false)?"checked":"")+'> отвечать числом (для расчётных заданий)</label>'+
+     '<div id="taskBox"></div></div>';
+  $("app").innerHTML=h;
+  startSectionPractice(key);
+  $("inputMode").onchange=e=>{set(K.input,e.target.checked);renderPractice();};
+  if(document.getElementById("calc"))initCalc();
+}
+
+/* ---------- калькулятор ---------- */
+function calcBlock(bare){
+  return (bare?"":"<h2>Калькулятор</h2>")+'<p class="sub">Введите числа — показатели посчитаются сразу.</p>'+
+  '<div id="calc"><div class="calcgrid">'+
+  '<label class="field">Родившиеся<input id="cBorn" type="number" placeholder="12 400"></label>'+
+  '<label class="field">Умершие<input id="cDied" type="number" placeholder="14 100"></label>'+
+  '<label class="field">Прибывшие<input id="cCame" type="number" placeholder="8 600"></label>'+
+  '<label class="field">Выбывшие<input id="cLeft" type="number" placeholder="9 400"></label>'+
+  '<label class="field">Население, чел.<input id="cPop" type="number" placeholder="1 268 000"></label>'+
+  '<label class="field">Площадь, тыс. км²<input id="cArea" type="number" placeholder="47"></label>'+
+  '<label class="field">Городское население<input id="cTown" type="number" placeholder="1 036 000"></label>'+
+  '</div><div class="calcres" id="calcOut"></div></div>';
+}
+function initCalc(){
+  const ids=["cBorn","cDied","cCame","cLeft","cPop","cArea","cTown"];
+  ids.forEach(i=>$(i).addEventListener("input",updateCalc));
+  updateCalc();
+}
+function updateCalc(){
+  const v=id=>{const el=$(id);const n=parseFloat(String(el.value).replace(/\s/g,""));return isNaN(n)?null:n;};
+  const born=v("cBorn"),died=v("cDied"),came=v("cCame"),left=v("cLeft"),pop=v("cPop"),area=v("cArea"),town=v("cTown");
+  const out=[];
+  if(born!==null&&died!==null)out.push(["Естественный прирост",(born-died)+" чел."]);
+  if(came!==null&&left!==null)out.push(["Миграционный прирост",(came-left)+" чел."]);
+  if(born!==null&&died!==null&&came!==null&&left!==null)out.push(["Общий прирост",(born-died+came-left)+" чел."]);
+  if(pop!==null&&area)out.push(["Плотность",Math.round(pop/(area*1000))+" чел./км²"]);
+  if(pop&&town!==null)out.push(["Доля городского",Math.round(town/pop*100)+" %"]);
+  $("calcOut").innerHTML=out.length?out.map(([a,b])=>'<div><span>'+a+'</span><b>'+b+'</b></div>').join(""):'<div class="note">Введите данные</div>';
+}
+
+/* ---------- схема плотности ---------- */
+const OKRUGS=[["Центральный",60],["Северо-Западный",8],["Южный",38],["Северо-Кавказский",57],
+              ["Приволжский",28],["Уральский",7],["Сибирский",4],["Дальневосточный",1]];
+function mapBlock(){
+  let h='<h2>Схема плотности населения</h2><p class="sub">Средняя плотность по федеральным округам, чел./км² (округлённо)</p><div class="mapgrid">';
+  OKRUGS.forEach(([n,v])=>{
+    const a=0.08+v/60*0.5;
+    h+='<div class="mapcard" style="background:rgba(47,107,79,'+a.toFixed(2)+')"><span>'+n+'</span><b>'+v+'</b></div>';
+  });
+  h+='</div><p class="note">Значения приближённые, для сравнения округов между собой.</p>';
+  return h;
+}
+
+/* ---------- практика раздела ---------- */
+let secState=null;
+function startSectionPractice(key){
+  const tasks=TASKS.filter(t=>t.section===key);
+  secState={key,tasks,order:shuffle(tasks.map((_,i)=>i)),i:0,answered:false};
+  renderPractice();
+}
+function renderPractice(){
+  const st=secState;const t=st.tasks[st.order[st.i%st.order.length]];st.answered=false;
+  const numeric=get(K.input,false)&&t.numeric;
+  let h='<div class="bar"><i style="width:'+Math.round(st.i/st.order.length*100)+'%"></i></div>';
+  h+='<div class="type">'+esc(t.type)+' · задание '+(st.i+1)+' из '+st.order.length+'</div>';
+  h+='<div class="q" id="qtext">'+esc(t.text)+'</div>';
+  if(numeric){
+    h+='<div class="answer"><label class="sr-only" for="numInput">Ответ числом</label>'+
+       '<input id="numInput" inputmode="decimal" placeholder="Ответ'+(t.unit?", "+esc(t.unit):"")+'">'+
+       '<button class="btn" id="checkBtn">Проверить</button></div>'+
+       '<p class="hint">Пробелы и запятая допустимы: 1 250 или 1250,5</p>';
+  }else{
+    t.options.forEach((o,i)=>{h+='<button class="opt" type="button" data-i="'+i+'"><b>'+LETTERS[i]+')</b> '+esc(o)+'</button>';});
+  }
+  h+='<div class="fb" id="fb" role="status" aria-live="polite"></div><div class="row" id="nextRow" style="display:none">'+
+     '<button class="btn" id="nextBtn">Следующее задание</button><a class="btn ghost" href="#/trainer">Тренажёр</a></div>';
+  $("taskBox").innerHTML=h;
+  if(numeric){
+    $("checkBtn").onclick=practiceInput;
+    $("numInput").addEventListener("keydown",e=>{if(e.key==="Enter")practiceInput();});
+    $("numInput").focus();
+  }else{
+    document.querySelectorAll("#taskBox .opt").forEach(b=>b.onclick=()=>practiceAnswer(Number(b.dataset.i)));
+  }
+  $("nextBtn").onclick=()=>{st.i++;renderPractice();};
+}
+function practiceInput(){
+  const st=secState;if(st.answered)return;
+  const t=st.tasks[st.order[st.i%st.order.length]];
+  const val=$("numInput").value;
+  if(!val.trim()){$("numInput").focus();return;}
+  st.answered=true;st.picked=val;
+  $("numInput").disabled=true;$("checkBtn").disabled=true;
+  const ok=numOk(val,t.answerValue);
+  bump(t.section,ok);markWrong(t.id,!ok);
+  const fb=$("fb");
+  fb.className="fb show "+(ok?"ok":"no");
+  fb.innerHTML="<b>"+(ok?"Верно":"Неверно. Правильный ответ: "+esc(t.answerValue)+(t.unit?" "+esc(t.unit):""))+"</b>"+esc(t.explain)+stepsHtml(t);
+  $("nextRow").style.display="flex";
+  $("nextBtn").focus();
+}
+function practiceAnswer(pick){
+  const st=secState;if(st.answered)return;st.answered=true;st.picked=pick;
+  const t=st.tasks[st.order[st.i%st.order.length]];
+  const ok=pick===t.answer;
+  document.querySelectorAll("#taskBox .opt").forEach((b,i)=>{b.disabled=true;
+    if(i===t.answer)b.classList.add("correct");else if(i===pick)b.classList.add("wrong");});
+  bump(t.section,ok);markWrong(t.id,!ok);
+  const fb=$("fb");
+  fb.className="fb show "+(ok?"ok":"no");
+  fb.innerHTML="<b>"+(ok?"Верно":"Неверно. Правильный ответ: "+esc(t.options[t.answer]))+"</b>"+esc(t.explain)+stepsHtml(t);
+  $("nextRow").style.display="flex";
+  $("nextBtn").focus();
+}
+function stepsHtml(t){
+  if(!t.steps||!t.steps.length)return "";
+  return '<details><summary>Как решать</summary><ol>'+t.steps.map(s=>'<li>'+esc(s)+'</li>').join("")+'</ol></details>';
+}
+
+/* ---------- сессия: тренажёр, экзамен, ошибки ---------- */
+let session=null;
+function startSession(mode,tasks,opts){
+  session={mode,tasks,i:0,answers:[],input:!!opts.input,started:Date.now(),done:false};
+  if(mode==="exam"){session.left=15*60;session.timer=setInterval(tick,1000);}
+  renderSessionQuestion();
+}
+function tick(){
+  if(!session)return;
+  session.left--;
+  const el=$("timer");
+  if(el){el.textContent=fmtTime(session.left);if(session.left<=120)el.classList.add("low");}
+  if(session.left<=0)finishSession();
+}
+function fmtTime(s){const m=Math.floor(s/60),x=s%60;return m+":"+String(x).padStart(2,"0");}
+
+function sessionHeader(){
+  const st=session;const titles={train:"Тренажёр",exam:"Экзамен",mistakes:"Работа над ошибками"};
+  let right='';
+  if(st.mode==="exam")right='<span class="timer'+(st.left<=120?" low":"")+'" id="timer">'+fmtTime(st.left)+'</span>';
+  else right='<span class="note">Верно: '+st.answers.filter(a=>a.ok).length+'</span>';
+  return '<div class="row" style="justify-content:space-between"><span class="type">'+titles[st.mode]+' · '+(st.i+1)+' из '+st.tasks.length+'</span>'+right+'</div>'+
+         '<div class="bar"><i style="width:'+Math.round(st.i/st.tasks.length*100)+'%"></i></div>';
+}
+
+function renderSessionQuestion(){
+  const st=session;const t=st.tasks[st.i];st.picked=null;
+  let h='<div class="card">'+sessionHeader();
+  h+='<div class="type">'+esc(t.type)+'</div><div class="q" id="qtext">'+esc(t.text)+'</div>';
+  if(st.input&&t.numeric){
+    h+='<div class="answer"><label class="sr-only" for="numInput">Ответ числом</label>'+
+       '<input id="numInput" inputmode="decimal" placeholder="Ответ'+(t.unit?", "+esc(t.unit):"")+'">'+
+       '<button class="btn" id="checkBtn">Проверить</button></div>'+
+       '<p class="hint">Пробелы и запятая допустимы: 1 250 или 1250,5</p>';
+  }else{
+    t.options.forEach((o,i)=>{h+='<button class="opt" type="button" data-i="'+i+'" aria-label="Вариант '+LETTERS[i]+': '+esc(o)+'"><b>'+LETTERS[i]+')</b> '+esc(o)+'</button>';});
+    h+='<p class="hint no-print">Клавиши 1–'+t.options.length+' — выбрать вариант, Enter — далее.</p>';
+  }
+  h+='<div class="fb" id="fb" role="status" aria-live="polite"></div><div class="row" id="nextRow" style="display:none">'+
+     '<button class="btn" id="nextBtn">'+(st.i+1<st.tasks.length?"Далее":"Завершить")+'</button>';
+  if(st.mode==="exam")h+='<button class="btn ghost" id="finishBtn">Завершить экзамен</button>';
+  h+='</div></div>';
+  $("app").innerHTML=h;
+  if(st.input&&t.numeric){
+    $("checkBtn").onclick=submitInput;
+    $("numInput").addEventListener("keydown",e=>{if(e.key==="Enter")submitInput();});
+    $("numInput").focus();
+  }else{
+    document.querySelectorAll("#app .opt").forEach(b=>b.onclick=()=>choose(Number(b.dataset.i)));
+  }
+  $("nextBtn").onclick=nextQuestion;
+  if($("finishBtn"))$("finishBtn").onclick=()=>{if(confirm("Завершить экзамен?"))finishSession();};
+}
+
+function choose(i){
+  const st=session;const t=st.tasks[st.i];
+  if(st.mode==="exam"){
+    st.picked=i;
+    document.querySelectorAll(".opt").forEach((b,k)=>{
+      b.classList.toggle("sel",k===i);
+      b.setAttribute("aria-pressed",k===i?"true":"false");
+    });
+    $("nextRow").style.display="flex";
+    $("nextBtn").focus();
+    return;
+  }
+  if(st.picked!==null)return;
+  st.picked=i;const ok=i===t.answer;record(t,ok);
+  document.querySelectorAll(".opt").forEach((b,k)=>{b.disabled=true;
+    if(k===t.answer)b.classList.add("correct");else if(k===i&&!ok)b.classList.add("wrong");});
+  const fb=$("fb");fb.className="fb show "+(ok?"ok":"no");
+  fb.innerHTML="<b>"+(ok?"Верно":"Неверно. Правильный ответ: "+esc(t.options[t.answer]))+"</b>"+esc(t.explain)+stepsHtml(t);
+  $("nextRow").style.display="flex";
+  $("nextBtn").focus();
+}
+function submitInput(){
+  const st=session;const t=st.tasks[st.i];if(st.picked!==null)return;
+  const val=$("numInput").value;
+  const fb=$("fb");
+  if(!val.trim()){$("numInput").focus();return;}
+  if(isNaN(parseNum(val))){
+    fb.className="fb show no";
+    fb.innerHTML="<b>Не похоже на число.</b>Введите ответ цифрами: 1250 или 1250,5.";
+    $("numInput").focus();return;
+  }
+  const ok=numOk(val,t.answerValue);
+  st.picked=val;record(t,ok);
+  $("numInput").disabled=true;$("checkBtn").disabled=true;
+  fb.className="fb show "+(ok?"ok":"no");
+  fb.innerHTML="<b>"+(ok?"Верно":"Неверно. Правильный ответ: "+esc(t.answerValue)+(t.unit?" "+esc(t.unit):""))+"</b>"+esc(t.explain)+stepsHtml(t);
+  $("nextRow").style.display="flex";
+  $("nextBtn").focus();
+}
+function record(t,ok){
+  session.answers.push({id:t.id,section:t.section,ok:ok,picked:session.picked,text:t.text,type:t.type,
+                        correct:(t.numeric&&session.input)?String(t.answerValue)+(t.unit?" "+t.unit:""):t.options[t.answer],
+                        explain:t.explain});
+  bump(t.section,ok);markWrong(t.id,!ok);
+}
+function nextQuestion(){
+  const st=session;const t=st.tasks[st.i];
+  if(st.mode==="exam"){
+    if(st.picked===null){alert("Выберите ответ");return;}
+    record(t,st.picked===t.answer);
+  }
+  st.i++;
+  if(st.i<st.tasks.length)renderSessionQuestion();else finishSession();
+}
+function finishSession(){
+  if(!session||session.done)return;
+  session.done=true;if(session.timer)clearInterval(session.timer);
+  renderResult();
+}
+function renderResult(){
+  const st=session;const total=st.tasks.length;
+  const ok=st.answers.filter(a=>a.ok).length;const percent=total?Math.round(ok/total*100):0;
+  let h='<div class="card"><h1>'+(st.mode==="exam"?"Экзамен завершён":"Игра окончена")+'</h1>';
+  h+='<p class="sub">'+(percent>=90?"Отличный результат.":percent>=70?"Хороший результат, есть что повторить.":"Стоит разобрать ошибки и пройти ещё раз.")+'</p>';
+  h+='<div class="stats"><div class="stat"><span>Верных</span><strong>'+ok+' из '+total+'</strong></div>'+
+     '<div class="stat"><span>Результат</span><strong>'+percent+'%</strong></div>';
+  if(st.mode==="exam"){const spent=Math.round((Date.now()-st.started)/1000);
+    h+='<div class="stat"><span>Время</span><strong>'+fmtTime(spent)+'</strong></div>';}
+  h+='</div>';
+
+  const bySec={};
+  st.answers.forEach(a=>{bySec[a.section]=bySec[a.section]||{ok:0,all:0};bySec[a.section].all++;if(a.ok)bySec[a.section].ok++;});
+  if(Object.keys(bySec).length){
+    h+='<h2>По разделам</h2>';
+    Object.keys(bySec).forEach(k=>{const d=bySec[k];const p=Math.round(d.ok/d.all*100);
+      h+='<div class="note">'+esc(titleOf(k))+': '+d.ok+' из '+d.all+'</div><div class="bar"><i style="width:'+p+'%"></i></div>';});
+  }
+
+  if(st.answers.length){
+    h+='<h2>Разбор ответов</h2>';
+    st.answers.forEach((a,i)=>{
+      h+='<div class="miss"><div class="t">'+(i+1)+'. '+esc(a.type)+' · '+(a.ok?"верно":"ошибка")+'</div>'+
+         esc(a.text)+'<br><b>Ответ: '+esc(a.correct)+'</b><br><span class="note">'+esc(a.explain)+'</span></div>';
+    });
+  }
+  h+='<div class="row"><button class="btn" id="again">Ещё раз</button>'+
+     '<a class="btn ghost" href="#/mistakes">Ошибки ('+get(K.wrong,[]).length+')</a>'+
+     '<a class="btn ghost" href="#/">На главную</a></div></div>';
+  $("app").innerHTML=h;
+  $("again").onclick=()=>{if(st.mode==="train")startTrainer();else if(st.mode==="exam")startExam();else location.hash="#/mistakes";};
+}
+
+/* ---------- запуск режимов ---------- */
+function pick(tasks,n){return shuffle(tasks.slice()).slice(0,n);}
+
+function renderTrainer(){
+  nav("trainer");
+  if(session&&session.mode==="train"&&!session.done){renderSessionQuestion();return;}
+  const used=get(K.used,[]);const left=TASKS.length-used.filter(id=>TASKS.some(t=>t.id===id)).length;
+  let h='<div class="card"><h1>Тренажёр</h1><p class="sub">10 заданий из разных разделов, без повторов</p>';
+  h+='<p>Задания выбираются случайно; пройденные запоминаются, следующая игра предложит другие. После ответа — решение по шагам.</p>';
+  h+='<label class="note"><input type="checkbox" id="inputMode" '+(get(K.input,false)?"checked":"")+'> отвечать числом (без вариантов)</label>';
+  h+='<p class="note">Осталось новых заданий: <b>'+Math.max(left,0)+'</b> из '+TASKS.length+'</p>';
+  h+='<div class="row"><button class="btn" id="start">Начать</button><a class="btn ghost" href="#/exam">Режим экзамена</a></div></div>';
+  $("app").innerHTML=h;
+  $("inputMode").onchange=e=>set(K.input,e.target.checked);
+  $("start").onclick=startTrainer;
+}
+function startTrainer(){
+  const inputMode=get(K.input,false);
+  let used=get(K.used,[]);let pool=TASKS.filter(t=>used.indexOf(t.id)===-1);let chosen;
+  if(pool.length<10){chosen=pool.slice();const taken=new Set(chosen.map(t=>t.id));
+    chosen=chosen.concat(pick(TASKS.filter(t=>!taken.has(t.id)),10-chosen.length));used=[];}
+  else chosen=pick(pool,10);
+  used=used.concat(chosen.map(t=>t.id));set(K.used,used);
+  startSession("train",chosen,{input:inputMode});
+}
+
+function renderExam(){
+  nav("exam");
+  if(session&&session.mode==="exam"&&!session.done){renderSessionQuestion();return;}
+  let h='<div class="card"><h1>Режим экзамена</h1><p class="sub">10 заданий · 15 минут · без подсказок</p>';
+  h+='<p>Во время экзамена ответы не проверяются: результат и разбор появятся в конце. Можно завершить досрочно.</p>';
+  h+='<label class="note"><input type="checkbox" id="inputMode" '+(get(K.input,false)?"checked":"")+'> отвечать числом (без вариантов)</label>';
+  h+='<div class="row"><button class="btn" id="start">Начать экзамен</button></div></div>';
+  $("app").innerHTML=h;
+  $("inputMode").onchange=e=>set(K.input,e.target.checked);
+  $("start").onclick=startExam;
+}
+function startExam(){startSession("exam",pick(TASKS,10),{input:get(K.input,false)});}
+
+function renderMistakes(){
+  nav("mistakes");
+  const ids=get(K.wrong,[]);const tasks=ids.map(id=>TASKS.find(t=>t.id===id)).filter(Boolean);
+  let h='<div class="card"><h1>Лист ошибок</h1>';
+  if(!tasks.length){h+='<p class="sub">Пока пусто: ошибок нет. Сюда попадут задания, в которых вы ошиблись.</p>';}
+  else{
+    h+='<p class="sub">Заданий с ошибками: '+tasks.length+'. Верный ответ убирает задание из списка.</p>';
+    h+='<div class="row"><button class="btn" id="repeat">Повторить ошибки</button><button class="btn ghost" id="clear">Очистить список</button></div>';
+    h+='<h2>Список</h2>';
+    tasks.forEach(t=>{h+='<div class="miss"><div class="t">'+esc(t.type)+'</div>'+esc(t.text)+'</div>';});
+  }
+  h+='</div>';$("app").innerHTML=h;
+  if(tasks.length){
+    $("repeat").onclick=()=>startSession("mistakes",tasks.slice(0,20),{input:get(K.input,false)});
+    $("clear").onclick=()=>{if(confirm("Очистить список ошибок?")){set(K.wrong,[]);renderMistakes();}};
+  }
+}
+
+/* ---------- задачи: список и раздел ---------- */
+function renderTasksIndex(){
+  nav("tasks");
+  let h='<div class="card"><h1>Разделы заданий</h1><p class="sub">Только практика: задания одного типа с решением</p><div class="grid">';
+  SECTIONS.forEach(s=>{const n=TASKS.filter(t=>t.section===s.key).length;
+    h+='<a class="sec" href="#/t/'+s.key+'"><b>'+esc(s.title)+'</b><span>'+n+' заданий</span><i>Открыть →</i></a>';});
+  h+='</div></div>';$("app").innerHTML=h;
+}
+function renderTaskSection(key){
+  const s=sectionOf(key);if(!s){location.hash="#/tasks";return;}
+  nav("tasks");
+  let h='<div class="card"><div class="crumbs"><a href="#/">Главная</a> · <a href="#/tasks">Разделы заданий</a></div>';
+  h+='<h1>'+esc(s.title)+'</h1><p class="sub">'+esc(s.short)+'</p>'+
+     '<p class="note"><a href="#/s/'+key+'">Открыть теорию раздела →</a></p>'+
+     '<label class="note"><input type="checkbox" id="inputMode" '+(get(K.input,false)?"checked":"")+'> отвечать числом (для расчётных заданий)</label>'+
+     '<div id="taskBox"></div></div>';
+  $("app").innerHTML=h;startSectionPractice(key);
+  $("inputMode").onchange=e=>{set(K.input,e.target.checked);renderPractice();};
+}
+
+/* ---------- источники ---------- */
+const SOURCES=[
+  ["Росстат — Федеральная служба государственной статистики","https://rosstat.gov.ru",
+   "Официальные данные о численности, рождаемости, смертности, миграции и возрастно-половом составе населения. Здесь же публикуется «Демографический ежегодник России»."],
+  ["ЕМИСС — единая межведомственная информационная статистическая система","https://www.fedstat.ru",
+   "Показатели по стране и регионам в одном справочнике: удобно, когда нужны цифры по конкретному субъекту РФ."],
+  ["ФИПИ — Федеральный институт педагогических измерений","https://fipi.ru",
+   "Демоверсия, спецификация и кодификатор ЕГЭ по географии: что именно проверяется и в каком виде даются задания."],
+  ["ФИПИ — раздел ЕГЭ","https://fipi.ru/ege",
+   "Открытый банк заданий, методические рекомендации и документы, определяющие структуру экзамена."],
+  ["Рособрнадзор","https://obrnadzor.gov.ru",
+   "Расписание экзаменов, правила проведения ЕГЭ и официальные разъяснения."]
+];
+function renderSources(){
+  nav("sources");
+  let h='<div class="card"><div class="crumbs"><a href="#/">Главная</a> · Источники</div>'+
+    '<h1>Источники</h1><p class="sub">Только российские официальные ресурсы</p>';
+  SOURCES.forEach(([name,url,what])=>{
+    h+='<div class="src"><b>'+esc(name)+'</b><p>'+esc(what)+'</p>'+
+       '<p><a href="'+url+'" target="_blank" rel="noopener noreferrer">'+url.replace("https://","")+'</a></p></div>';
+  });
+  h+='<p class="note">Числа в заданиях и на схемах сайта условные: они нужны для отработки расчёта, а не для заучивания статистики. Реальные показатели берите в Росстате и ЕМИСС.</p>'+
+     '<div class="row"><a class="btn ghost" href="metodichka-dlya-uchitelya.docx" download>Скачать методичку</a>'+
+     '<a class="btn ghost" href="#/teacher">Собрать вариант</a></div></div>';
+  $("app").innerHTML=h;
+}
+
+/* ---------- учительский режим ---------- */
+let VARSET={n:10,keys:true,shuffle:true,sections:null};
+let variant=null;
+function renderTeacher(){
+  nav("teacher");
+  const sel=VARSET.sections||SECTIONS.map(s=>s.key);
+  let h='<div class="card"><div class="crumbs"><a href="#/">Главная</a> · Учителю</div>'+
+    '<h1>Вариант для класса</h1><p class="sub">Соберите работу из банка и распечатайте с ключами или без</p>'+
+    '<div class="row"><label class="field" style="max-width:200px">Заданий'+
+    '<select id="vCount">'+[5,10,15,20].map(n=>'<option'+(VARSET.n===n?" selected":"")+'>'+n+'</option>').join("")+'</select></label>'+
+    '<label class="note"><input type="checkbox" id="vKeys" '+(VARSET.keys?"checked":"")+'> печатать ключи</label>'+
+    '<label class="note"><input type="checkbox" id="vShuffle" '+(VARSET.shuffle?"checked":"")+'> перемешивать варианты ответов</label></div>'+
+    '<h2>Разделы</h2><div class="chips">'+SECTIONS.map(s=>
+      '<label><input type="checkbox" class="vsec" value="'+s.key+'"'+(sel.indexOf(s.key)>=0?" checked":"")+'> '+esc(s.title)+'</label>').join("")+'</div>'+
+    '<div class="row"><button class="btn" id="vBuild">Собрать вариант</button>'+
+    '<button class="btn ghost" id="vPrint">Печать</button>'+
+    '<button class="btn ghost" id="vKeysTxt">Ключи (.txt)</button></div>'+
+    '<p class="note">В окне печати выберите «Сохранить как PDF», если нужен файл для класса.</p></div>'+
+    '<div id="paperBox"></div>';
+  $("app").innerHTML=h;
+  $("vCount").onchange=e=>{VARSET.n=Number(e.target.value);if(variant)buildVariant();};
+  $("vKeys").onchange=e=>{VARSET.keys=e.target.checked;if(variant)renderPaper();};
+  $("vShuffle").onchange=e=>{VARSET.shuffle=e.target.checked;if(variant)buildVariant();};
+  document.querySelectorAll(".vsec").forEach(c=>c.onchange=()=>{
+    VARSET.sections=[...document.querySelectorAll(".vsec:checked")].map(x=>x.value);
+  });
+  $("vBuild").onclick=buildVariant;
+  $("vPrint").onclick=()=>{document.body.classList.toggle("keys-mode",VARSET.keys);window.print();};
+  $("vKeysTxt").onclick=downloadKeys;
+  if(variant)renderPaper();
+}
+function buildVariant(){
+  let keys=VARSET.sections||SECTIONS.map(s=>s.key);
+  if(!keys.length)keys=SECTIONS.map(s=>s.key);
+  const pool=TASKS.filter(t=>keys.indexOf(t.section)>=0);
+  const chosen=pick(pool,Math.min(VARSET.n,pool.length)).sort((a,b)=>SECTIONS.findIndex(s=>s.key===a.section)-SECTIONS.findIndex(s=>s.key===b.section));
+  variant=chosen.map(t=>{
+    let opts=t.options.map((o,i)=>({text:o,right:i===t.answer}));
+    if(VARSET.shuffle)opts=shuffle(opts.slice());
+    return {t,opts};
+  });
+  renderPaper();
+}
+function renderPaper(){
+  if(!variant||!variant.length){$("paperBox").innerHTML='<div class="card"><p class="note">Выберите хотя бы один раздел.</p></div>';return;}
+  let h='<div class="card"><div class="row no-print" style="justify-content:space-between"><h2 style="margin:0">Вариант</h2>'+
+        '<span class="note">Заданий: '+variant.length+' · ключи '+(VARSET.keys?"включены":"скрыты")+'</span></div>'+
+        '<div class="paper"><h3>Демография. Тренировочный вариант</h3>'+
+        '<p class="note">Фамилия, класс: ______________________________ · Дата: ____________</p>';
+  variant.forEach((v,i)=>{
+    const t=v.t;
+    h+='<div class="ptask"><b>'+(i+1)+'.</b> '+esc(t.text);
+    if(t.numeric&&!t.options.length){
+      h+='<div class="popt">Ответ: ______________________'+(t.unit?" ("+esc(t.unit)+")":"")+'</div>';
+    }else{
+      v.opts.forEach((o,k)=>{h+='<div class="popt">'+LETTERS[k]+') '+esc(o.text)+'</div>';});
+    }
+    h+='</div>';
+  });
+  h+='<div class="keys"><h2>Ключи</h2><table><tr><th>№</th><th>Ответ</th></tr>';
+  variant.forEach((v,i)=>{
+    const t=v.t;
+    let ans;
+    if(t.numeric&&!t.options.length){ans=String(t.answerValue)+(t.unit?" "+t.unit:"");}
+    else{const k=v.opts.findIndex(o=>o.right);ans=LETTERS[k];}
+    h+='<tr><td>'+(i+1)+'</td><td>'+esc(ans)+'</td></tr>';
+  });
+  h+='</table></div></div></div>';
+  $("paperBox").innerHTML=h;
+  document.body.classList.toggle("keys-mode",VARSET.keys);
+}
+function downloadKeys(){
+  if(!variant||!variant.length)return;
+  let txt="Демография. Тренировочный вариант. Ключи\n\n";
+  variant.forEach((v,i)=>{
+    const t=v.t;
+    const ans=(t.numeric&&!t.options.length)?String(t.answerValue)+(t.unit?" "+t.unit:""):LETTERS[v.opts.findIndex(o=>o.right)];
+    txt+=(i+1)+". "+ans+"\n";
+  });
+  const blob=new Blob([txt],{type:"text/plain;charset=utf-8"});
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);a.download="klyuchi-variant.txt";
+  document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+}
+
+/* ---------- маршруты ---------- */
+function route(){
+  const h=location.hash.replace(/^#\/?/,"");
+  if(typeof closeSettings==="function")closeSettings();
+  if(session&&session.timer)clearInterval(session.timer);
+  session=null;secState=null;
+  document.body.classList.remove("keys-mode");
+  if(h.indexOf("s/")===0)renderSection(h.slice(2));
+  else if(h.indexOf("t/")===0)renderTaskSection(h.slice(2));
+  else if(h==="theory")renderTheoryIndex();
+  else if(h==="tasks")renderTasksIndex();
+  else if(h==="trainer")renderTrainer();
+  else if(h==="exam")renderExam();
+  else if(h==="mistakes")renderMistakes();
+  else if(h==="teacher")renderTeacher();
+  else if(h==="sources")renderSources();
+  else if(h==="calc"){nav("calc");$("app").innerHTML='<div class="card"><h1>Калькулятор</h1>'+calcBlock(true)+'</div>';initCalc();}
+  else renderHome();
+  const m=$("app");if(m){m.focus({preventScroll:true});window.scrollTo(0,0);}
+}
+document.addEventListener("keydown",e=>{
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  const tag=(e.target.tagName||"").toLowerCase();
+  if(tag==="input"||tag==="textarea"||tag==="select")return;
+  const opts=document.querySelectorAll("#app .opt:not(:disabled)");
+  if(/^[1-4]$/.test(e.key)&&opts.length>=Number(e.key)){
+    e.preventDefault();opts[Number(e.key)-1].click();return;
+  }
+  if(e.key==="Enter"){
+    const nb=$("nextBtn"),nr=$("nextRow");
+    if(nb&&nr&&nr.style.display!=="none"){e.preventDefault();nb.click();}
+  }
+});
+window.addEventListener("hashchange",route);
+route();
+</script>
+</body>
+</html>
